@@ -64,6 +64,9 @@ class Trait(BaseVo):
                  triggered_federation_modifier: list[dict[str]] = None,
                  triggered_background_planet_modifier: list[dict[str]] = None,
                  triggered_councilor_modifier: list[dict[str]] = None,
+                 triggered_advocate_modifier: list[dict[str]] = None,
+                 triggered_pop_group_modifier: list[dict[str]] = None,
+                 triggered_country_modifier: list[dict[str]] = None,
                  on_gained_effect: dict[str] = None,
                  ai_weight: dict[str] = None,
                  selectable_weight: dict[str] = None,
@@ -122,6 +125,9 @@ class Trait(BaseVo):
         self._triggered_federation_modifier = triggered_federation_modifier or []
         self._triggered_background_planet_modifier = triggered_background_planet_modifier or []
         self._triggered_councilor_modifier = triggered_councilor_modifier or []
+        self._triggered_advocate_modifier = triggered_advocate_modifier or []
+        self._triggered_pop_group_modifier = triggered_pop_group_modifier or []
+        self._triggered_country_modifier = triggered_country_modifier or []
         self._on_gained_effect = on_gained_effect or {}
         self._ai_weight = ai_weight or {}
         self._selectable_weight = selectable_weight or {}
@@ -286,6 +292,9 @@ class Trait(BaseVo):
             '連邦(条件あり)': self.triggered_federation_modifier,
             '出身地(条件あり)': self.triggered_background_planet_modifier,
             '評議会(条件あり)': self.triggered_councilor_modifier,
+            '派閥(条件あり)': self.triggered_advocate_modifier,
+            'POPグループ(条件あり)': self.triggered_pop_group_modifier,
+            '帝国(条件あり)': self.triggered_country_modifier,
             'custom_tooltip': self.custom_tooltip,
             'custom_tooltip_with_modifiers': self.custom_tooltip_with_modifiers,
             'triggered_desc': self.triggered_desc,
@@ -383,6 +392,18 @@ class Trait(BaseVo):
     @property
     def triggered_councilor_modifier(self) -> str:
         return self._get_modifier(self._triggered_councilor_modifier, 'mod_')
+
+    @property
+    def triggered_advocate_modifier(self) -> str:
+        return self._get_modifier(self._triggered_advocate_modifier, 'mod_')
+
+    @property
+    def triggered_pop_group_modifier(self) -> str:
+        return self._get_modifier(self._triggered_pop_group_modifier, 'mod_')
+
+    @property
+    def triggered_country_modifier(self) -> str:
+        return self._get_modifier(self._triggered_country_modifier, 'mod_')
 
     @property
     def on_gained_effect(self) -> str:

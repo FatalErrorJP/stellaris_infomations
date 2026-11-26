@@ -20,4 +20,5 @@ class TraitParser(BaseParser):
                 'army_modifier', 'galcom_modifier', 'federation_modifier', 'background_planet_modifier', 'councilor_modifier', 'triggered_modifier',
                 'triggered_self_modifier', 'triggered_planet_modifier', 'triggered_system_modifier', 'triggered_sector_modifier',
                 'triggered_fleet_modifier', 'triggered_army_modifier', 'triggered_galcom_modifier', 'triggered_federation_modifier',
-                'triggered_background_planet_modifier', 'triggered_councilor_modifier', 'triggered_pop_group_modifier']
+                'triggered_background_planet_modifier', 'triggered_councilor_modifier', 'triggered_pop_group_modifier', 'triggered_advocate_modifier',
+                'triggered_country_modifier']

@@ -1,6 +1,6 @@
 
 function getVersion() {
-    return "v4.5.1";
+    return "v4.6.0";
 }
 
 function getElements() {
@@ -1019,7 +1019,7 @@ function getElements() {
       area:'工学',
       category: '産業学',
       weight: 90,
-      weight_modifier: [{"factor": "1.5", "modifier": [{"factor": "0", "has_policy_flag": "robots_outlawed"}, {"factor": "0.5", "OR": {"has_ethic": "\"ethic_fanatic_spiritualist\""}}, {"factor": "2", "is_materialist": "yes"}]}],
+      weight_modifier: [{"factor": "1.5", "modifier": [{"factor": "0", "has_policy_flag": "robots_outlawed"}, {"factor": "0.5", "is_spiritualist": "yes"}, {"factor": "2", "is_materialist": "yes"}]}],
       prerequisites: ["強化外骨格"],
       potential: {"NOR": {"has_ethic": "\"ethic_gestalt_consciousness\"", "is_individual_machine": "yes"}}
     },
@@ -1049,7 +1049,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 95,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["マスドライバー"],
       potential: {}
     },
@@ -1064,7 +1064,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 95,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["核ミサイル","核融合発電"],
       potential: {"country_uses_bio_ships": "no"}
     },
@@ -1079,7 +1079,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 95,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["コルベット"],
       potential: {"OR": {"country_uses_bio_ships": "no", "has_tradition": "tr_nanotech_4", "has_crisis_level": "crisis_level_2", "has_technology": "tech_cosmogenesis_escort"}}
     },
@@ -1394,7 +1394,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 95,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["赤色レーザー"],
       potential: {}
     },
@@ -1424,7 +1424,7 @@ function getElements() {
       area:'社会学',
       category: '生物学',
       weight: 100,
-      weight_modifier: [{"modifier": [{"factor": "0.01", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_individual_machine": "yes", "is_infernal_empire": "yes", "has_origin": "origin_synthetic_fertility"}, "NOR": {"has_country_flag": "non_lithoid_subspecies", "has_valid_civic": "civic_machine_assimilator", "any_owned_planet": {"OR": {"has_any_planet_farming_district": "yes", "has_any_agriculture_zone": "yes"}}}}, {"factor": "0.5", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_infernal_empire": "yes", "AND": {"is_individual_machine": "yes", "NOT": {"has_country_flag": "non_lithoid_subspecies"}}}}, {"factor": "1.25", "has_ethic": "ethic_pacifist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_pacifist"}, {"factor": "2", "has_relic": "r_pox_sample"}, {"factor": "2", "country_uses_bio_ships": "yes"}, {"factor": "5", "OR": {"has_country_flag": "non_lithoid_subspecies", "country_uses_bio_ships": "yes", "AND": {"is_machine_empire": "no", "is_lithoid_empire": "no", "is_individual_machine": "no"}}, "any_owned_planet": {"OR": {"has_any_planet_farming_district": "yes", "has_any_agriculture_zone": "yes"}}}]}],
+      weight_modifier: [{"modifier": [{"factor": "0.01", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_individual_machine": "yes", "is_infernal_empire": "yes", "has_origin": "origin_synthetic_fertility"}, "NOR": {"has_country_flag": "non_lithoid_subspecies", "has_valid_civic": "civic_machine_assimilator", "any_owned_planet": {"OR": {"has_any_planet_farming_district": "yes", "has_any_agriculture_zone": "yes"}}}}, {"factor": "0.5", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_infernal_empire": "yes", "AND": {"is_individual_machine": "yes", "NOT": {"has_country_flag": "non_lithoid_subspecies"}}}}, {"factor": "1.25", "has_ethic": "ethic_pacifist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_pacifist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_pacifist"}, {"factor": "2", "has_relic": "r_pox_sample"}, {"factor": "2", "country_uses_bio_ships": "yes"}, {"factor": "5", "OR": {"has_country_flag": "non_lithoid_subspecies", "country_uses_bio_ships": "yes", "AND": {"is_machine_empire": "no", "is_lithoid_empire": "no", "is_individual_machine": "no"}}, "any_owned_planet": {"OR": {"has_any_planet_farming_district": "yes", "has_any_agriculture_zone": "yes"}}}]}],
       prerequisites: ["農産業"],
       potential: {}
     },
@@ -1469,7 +1469,7 @@ function getElements() {
       area:'社会学',
       category: '生物学',
       weight: 95,
-      weight_modifier: [{"modifier": [{"factor": "2", "OR": {"has_ethic": "ethic_xenophile", "AND": {"has_ethic": "ethic_xenophobe", "NOT": {"has_ai_personality": "xenophobic_isolationists"}}}}, {"factor": "3", "OR": {"has_ethic": "ethic_fanatic_xenophile", "AND": {"has_ethic": "ethic_fanatic_xenophobe", "NOT": {"has_ai_personality": "xenophobic_isolationists"}}}}, {"factor": "0", "NOR": {"any_owned_planet": {"OR": {"has_deposit": "d_avian_reserve", "any_owned_pop_group": {"OR": {"is_sapient": "no", "is_livestock": "yes", "has_disconnected_drone_citizenship_type": "yes"}}}}}}, {"factor": "0", "is_guided_sapience_empire": "yes"}, {"factor": "2", "has_relic": "r_pox_sample"}]}],
+      weight_modifier: [{"modifier": [{"factor": "2", "OR": {"has_ethic": "ethic_xenophile", "AND": {"has_ethic": "ethic_xenophobe", "NOT": {"has_ai_personality": "xenophobic_isolationists"}}}}, {"factor": "3", "OR": {"has_ethic": "ethic_fanatic_xenophile", "AND": {"has_ethic": "ethic_fanatic_xenophobe", "NOT": {"has_ai_personality": "xenophobic_isolationists"}}}}, {"factor": "4", "OR": {"has_ethic": "ethic_absolute_xenophile", "AND": {"has_ethic": "ethic_absolute_xenophobe", "NOT": {"has_ai_personality": "xenophobic_isolationists"}}}}, {"factor": "0", "NOR": {"any_owned_planet": {"OR": {"has_deposit": "d_avian_reserve", "any_owned_pop_group": {"OR": {"is_sapient": "no", "is_livestock": "yes", "has_disconnected_drone_citizenship_type": "yes"}}}}}}, {"factor": "0", "is_guided_sapience_empire": "yes"}, {"factor": "2", "has_relic": "r_pox_sample"}]}],
       prerequisites: [],
       potential: {"is_regular_empire": "yes"}
     },
@@ -1724,7 +1724,7 @@ function getElements() {
       area:'社会学',
       category: '統治学',
       weight: 85,
-      weight_modifier: [{"factor": "2", "modifier": [{"factor": "2", "is_galactic_community_member": "yes"}, {"factor": "2", "has_ethic": "ethic_fanatic_xenophile"}, {"factor": "1.25", "has_ethic": "ethic_xenophile"}, {"factor": "0.5", "has_ethic": "ethic_xenophobe"}, {"factor": "0.25", "has_ethic": "ethic_fanatic_xenophobe"}]}],
+      weight_modifier: [{"factor": "2", "modifier": [{"factor": "2", "is_galactic_community_member": "yes"}, {"factor": "2.75", "has_ethic": "ethic_absolute_xenophile"}, {"factor": "2", "has_ethic": "ethic_fanatic_xenophile"}, {"factor": "1.25", "has_ethic": "ethic_xenophile"}, {"factor": "0.5", "has_ethic": "ethic_xenophobe"}, {"factor": "0.25", "has_ethic": "ethic_fanatic_xenophobe"}, {"factor": "0.1", "has_ethic": "ethic_absolute_xenophobe"}]}],
       prerequisites: ["植民地集権化"],
       potential: {"OR": {"days_passed": "0", "any_relation": {"can_form_federation_with_empire": "yes"}, "has_tradition": "tr_diplomacy_adopt"}}
     },
@@ -2369,7 +2369,7 @@ function getElements() {
       area:'工学',
       category: '産業学',
       weight: 70,
-      weight_modifier: [{"modifier": [{"factor": "0", "has_policy_flag": "robots_outlawed"}, {"factor": "0.5", "OR": {"has_ethic": "\"ethic_fanatic_spiritualist\""}}, {"factor": "2", "is_materialist": "yes"}, {"factor": "2", "has_origin": "origin_mechanists"}]}],
+      weight_modifier: [{"modifier": [{"factor": "0", "has_policy_flag": "robots_outlawed"}, {"factor": "0.5", "is_spiritualist": "yes"}, {"factor": "2", "is_materialist": "yes"}, {"factor": "2", "has_origin": "origin_mechanists"}]}],
       prerequisites: ["人工労働力","植民地集権化"],
       potential: {"NOR": {"has_ethic": "\"ethic_gestalt_consciousness\"", "is_individual_machine": "yes"}}
     },
@@ -2429,7 +2429,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 85,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["コイルガン"],
       potential: {}
     },
@@ -2444,7 +2444,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 75,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "0.5", "NOT": {"has_technology": "\"tech_mass_drivers_1\""}}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}, {"factor": "0.5", "NOT": {"has_technology": "\"tech_mass_drivers_1\""}}]}],
       prerequisites: ["コイルガン"],
       potential: {}
     },
@@ -2459,7 +2459,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 85,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["核融合ミサイル"],
       potential: {"country_uses_bio_ships": "no"}
     },
@@ -2474,7 +2474,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 75,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["OR","=","{","ハーヴィンジャー","スティンガー","核融合ミサイル","}"],
       potential: {}
     },
@@ -2779,6 +2779,36 @@ function getElements() {
       potential: {"has_first_contact_dlc": "yes"}
     },
     classes: 'engineering'
+},
+{
+    data: {
+      id: 'tech_galactic_halls',
+      name: '銀河殿堂',
+      tier: 2,
+      cost: 2000,
+      area:'社会学',
+      category: '統治学',
+      weight: 85,
+      weight_modifier: [{"modifier": [{"exists": "ideology", "is_fanatic": "yes", "mult": "2"}]}],
+      prerequisites: [],
+      potential: {"has_force_of_will_dlc": "yes", "OR": {"exists": "ideology", "is_country_type": "rebel"}}
+    },
+    classes: 'society'
+},
+{
+    data: {
+      id: 'tech_cultural_envoys',
+      name: '[GetCulturalEnvoyNamePlural]',
+      tier: 2,
+      cost: 2000,
+      area:'社会学',
+      category: '統治学',
+      weight: 0,
+      weight_modifier: [],
+      prerequisites: [],
+      potential: {"has_force_of_will_dlc": "yes"}
+    },
+    classes: 'society'
 },
 {
     data: {
@@ -3284,7 +3314,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 85,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["青色レーザー"],
       potential: {}
     },
@@ -3299,7 +3329,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 75,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "0.5", "NOT": {"has_technology": "\"tech_lasers_1\""}}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}, {"factor": "0.5", "NOT": {"has_technology": "\"tech_lasers_1\""}}]}],
       prerequisites: ["青色レーザー"],
       potential: {}
     },
@@ -3314,7 +3344,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 75,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "0.5", "NOT": {"has_technology": "\"tech_lasers_1\""}}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}, {"factor": "0.5", "NOT": {"has_technology": "\"tech_lasers_1\""}}]}],
       prerequisites: ["青色レーザー"],
       potential: {}
     },
@@ -3404,7 +3434,7 @@ function getElements() {
       area:'社会学',
       category: '生物学',
       weight: 85,
-      weight_modifier: [{"modifier": [{"factor": "0.01", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_individual_machine": "yes", "is_infernal_empire": "yes", "has_origin": "origin_synthetic_fertility"}, "NOR": {"has_country_flag": "non_lithoid_subspecies", "has_valid_civic": "civic_machine_assimilator", "any_owned_planet": {"OR": {"has_any_planet_farming_district": "yes", "has_any_agriculture_zone": "yes"}}}}, {"factor": "0.5", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_infernal_empire": "yes", "AND": {"is_individual_machine": "yes", "NOT": {"has_country_flag": "non_lithoid_subspecies"}}}}, {"factor": "1.25", "has_ethic": "ethic_pacifist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_pacifist"}, {"factor": "2", "has_relic": "r_pox_sample"}, {"factor": "2", "country_uses_bio_ships": "yes"}]}],
+      weight_modifier: [{"modifier": [{"factor": "0.01", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_individual_machine": "yes", "is_infernal_empire": "yes", "has_origin": "origin_synthetic_fertility"}, "NOR": {"has_country_flag": "non_lithoid_subspecies", "has_valid_civic": "civic_machine_assimilator", "any_owned_planet": {"OR": {"has_any_planet_farming_district": "yes", "has_any_agriculture_zone": "yes"}}}}, {"factor": "0.5", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_infernal_empire": "yes", "AND": {"is_individual_machine": "yes", "NOT": {"has_country_flag": "non_lithoid_subspecies"}}}}, {"factor": "1.25", "has_ethic": "ethic_pacifist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_pacifist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_pacifist"}, {"factor": "2", "has_relic": "r_pox_sample"}, {"factor": "2", "country_uses_bio_ships": "yes"}]}],
       prerequisites: ["環境シミュレーション"],
       potential: {"is_wilderness_empire": "no"}
     },
@@ -3584,7 +3614,7 @@ function getElements() {
       area:'社会学',
       category: '生物学',
       weight: 75,
-      weight_modifier: [{"modifier": [{"factor": "0.5", "has_ethic": "ethic_fanatic_xenophobe"}, {"factor": "0.75", "has_ethic": "ethic_xenophobe"}, {"factor": "1.25", "has_ethic": "ethic_xenophile"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_xenophile"}, {"factor": "2", "has_relic": "r_pox_sample"}, {"factor": "0.5", "is_individual_machine": "yes"}, {"factor": "0.5", "has_origin": "origin_synthetic_fertility"}, {"factor": "2", "AND": {"is_individual_machine": "yes", "any_owned_species": {"is_organic_species": "yes"}}}, {"factor": "5", "is_guided_sapience_empire": "yes"}, {"factor": "0", "NOR": {"has_country_flag": "found_presapients", "any_planet_within_border": {"any_owned_pop_group": {"is_sapient": "no", "NOT": {"has_trait": "trait_nascent_stage"}}}}}]}],
+      weight_modifier: [{"modifier": [{"factor": "0.25", "has_ethic": "ethic_absolute_xenophobe"}, {"factor": "0.5", "has_ethic": "ethic_fanatic_xenophobe"}, {"factor": "0.75", "has_ethic": "ethic_xenophobe"}, {"factor": "1.25", "has_ethic": "ethic_xenophile"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_xenophile"}, {"factor": "1.75", "has_ethic": "ethic_absolute_xenophile"}, {"factor": "2", "has_relic": "r_pox_sample"}, {"factor": "0.5", "is_individual_machine": "yes"}, {"factor": "0.5", "has_origin": "origin_synthetic_fertility"}, {"factor": "2", "AND": {"is_individual_machine": "yes", "any_owned_species": {"is_organic_species": "yes"}}}, {"factor": "5", "is_guided_sapience_empire": "yes"}, {"factor": "0", "NOR": {"has_country_flag": "found_presapients", "any_planet_within_border": {"any_owned_pop_group": {"is_sapient": "no", "NOT": {"has_trait": "trait_nascent_stage"}}}}}]}],
       prerequisites: ["ゲノムマッピング"],
       potential: {"NOR": {"has_valid_civic": "civic_fanatic_purifiers", "is_natural_design_empire": "yes", "is_wilderness_empire": "yes"}, "OR": {"is_machine_empire": "no", "has_civic": "civic_machine_guided_sapience"}}
     },
@@ -3959,7 +3989,7 @@ function getElements() {
       area:'社会学',
       category: '統治学',
       weight: 85,
-      weight_modifier: [{"factor": "2", "modifier": [{"factor": "1.25", "has_ethic": "ethic_xenophile"}, {"factor": "2", "has_ethic": "ethic_fanatic_xenophile"}, {"factor": "2", "is_galactic_community_member": "yes"}, {"factor": "0.01", "has_civic": "civic_inwards_perfection"}]}],
+      weight_modifier: [{"factor": "2", "modifier": [{"factor": "1.25", "has_ethic": "ethic_xenophile"}, {"factor": "2", "has_ethic": "ethic_fanatic_xenophile"}, {"factor": "2.75", "has_ethic": "ethic_absolute_xenophile"}, {"factor": "2", "is_galactic_community_member": "yes"}, {"factor": "0.01", "has_civic": "civic_inwards_perfection"}]}],
       prerequisites: ["連邦規約"],
       potential: {"is_regular_empire": "yes"}
     },
@@ -4454,7 +4484,7 @@ function getElements() {
       area:'工学',
       category: '材料工学',
       weight: 60,
-      weight_modifier: [{"modifier": [{"factor": "0", "NOR": {"has_technology": "tech_rare_crystals", "has_country_flag": "has_market_access"}}, {"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "0", "NOR": {"has_technology": "tech_rare_crystals", "has_country_flag": "has_market_access"}}, {"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["モーラー"],
       potential: {"country_uses_bio_ships": "yes"}
     },
@@ -4874,7 +4904,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 65,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["レールガン"],
       potential: {}
     },
@@ -4889,7 +4919,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 50,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["発展型レールガン"],
       potential: {}
     },
@@ -4904,7 +4934,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 65,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["機関砲"],
       potential: {}
     },
@@ -4919,7 +4949,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 70,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["対空砲"],
       potential: {}
     },
@@ -4934,7 +4964,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 65,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["反物質ミサイル"],
       potential: {"country_uses_bio_ships": "no"}
     },
@@ -4949,7 +4979,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 60,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["宙間魚雷"],
       potential: {"country_uses_bio_ships": "no"}
     },
@@ -4984,6 +5014,21 @@ function getElements() {
       potential: {"has_first_contact_dlc": "yes"}
     },
     classes: 'physics'
+},
+{
+    data: {
+      id: 'tech_ideology_projection_1',
+      name: 'イデオロギーの投射',
+      tier: 3,
+      cost: 4000,
+      area:'社会学',
+      category: '統治学',
+      weight: 65,
+      weight_modifier: [],
+      prerequisites: ["銀河殿堂"],
+      potential: {"has_force_of_will_dlc": "yes", "has_country_flag": "unlock_tech_ideology_projection"}
+    },
+    classes: 'society'
 },
 {
     data: {
@@ -5564,7 +5609,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 65,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["紫外線レーザー"],
       potential: {}
     },
@@ -5579,7 +5624,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 65,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["プラズマ投射砲"],
       potential: {}
     },
@@ -5594,7 +5639,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 65,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["ディスラプター"],
       potential: {}
     },
@@ -5609,7 +5654,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 50,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "0.5", "NOT": {"has_technology": "\"tech_lasers_1\""}}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}, {"factor": "0.5", "NOT": {"has_technology": "\"tech_lasers_1\""}}]}],
       prerequisites: ["X線レーザー","OR","=","{","宙間魚雷","ハーヴィンジャー","}"],
       potential: {}
     },
@@ -5699,7 +5744,7 @@ function getElements() {
       area:'社会学',
       category: '生物学',
       weight: 65,
-      weight_modifier: [{"modifier": [{"factor": "0.01", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_individual_machine": "yes", "is_infernal_empire": "yes", "has_origin": "origin_synthetic_fertility"}, "NOR": {"has_country_flag": "non_lithoid_subspecies", "has_valid_civic": "civic_machine_assimilator", "any_owned_planet": {"OR": {"has_any_planet_farming_district": "yes", "has_any_agriculture_zone": "yes"}}}}, {"factor": "0.5", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_infernal_empire": "yes", "AND": {"is_individual_machine": "yes", "NOT": {"has_country_flag": "non_lithoid_subspecies"}}}}, {"factor": "1.25", "has_ethic": "ethic_pacifist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_pacifist"}, {"factor": "2", "has_relic": "r_pox_sample"}, {"factor": "2", "country_uses_bio_ships": "yes"}]}],
+      weight_modifier: [{"modifier": [{"factor": "0.01", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_individual_machine": "yes", "is_infernal_empire": "yes", "has_origin": "origin_synthetic_fertility"}, "NOR": {"has_country_flag": "non_lithoid_subspecies", "has_valid_civic": "civic_machine_assimilator", "any_owned_planet": {"OR": {"has_any_planet_farming_district": "yes", "has_any_agriculture_zone": "yes"}}}}, {"factor": "0.5", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_infernal_empire": "yes", "AND": {"is_individual_machine": "yes", "NOT": {"has_country_flag": "non_lithoid_subspecies"}}}}, {"factor": "1.25", "has_ethic": "ethic_pacifist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_pacifist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_pacifist"}, {"factor": "2", "has_relic": "r_pox_sample"}, {"factor": "2", "country_uses_bio_ships": "yes"}]}],
       prerequisites: ["遺伝子改良作物"],
       potential: {"is_wilderness_empire": "no"}
     },
@@ -5834,7 +5879,7 @@ function getElements() {
       area:'社会学',
       category: '生物学',
       weight: 60,
-      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0.50", "NOR": {"has_trait_in_council": {"TRAIT": "leader_trait_spark_of_genius_2"}}}, {"factor": "0", "has_ethic": "\"ethic_fanatic_egalitarian\""}, {"factor": "0.25", "is_egalitarian": "yes"}, {"factor": "2", "is_authoritarian": "yes"}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_selected_lineages"}}}, {"factor": "2", "has_relic": "r_pox_sample"}, {"factor": "0.5", "is_individual_machine": "yes", "any_owned_species": {"is_organic_species": "no"}}]}],
+      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0.50", "NOR": {"has_trait_in_council": {"TRAIT": "leader_trait_spark_of_genius_2"}}}, {"factor": "0", "is_fanatic_egalitarian": "yes"}, {"factor": "0.25", "is_egalitarian": "yes"}, {"factor": "2", "is_authoritarian": "yes"}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_selected_lineages"}}}, {"factor": "2", "has_relic": "r_pox_sample"}, {"factor": "0.5", "is_individual_machine": "yes", "any_owned_species": {"is_organic_species": "no"}}]}],
       prerequisites: ["生命活性剤"],
       potential: {"is_machine_empire": "no"}
     },
@@ -5954,7 +5999,7 @@ function getElements() {
       area:'社会学',
       category: '超能力',
       weight: 65,
-      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0", "has_shroud_dlc": "no", "has_ethic": "ethic_gestalt_consciousness"}, {"factor": "0.5", "is_spiritualist": "no"}, {"factor": "2", "has_ethic": "\"ethic_fanatic_spiritualist\""}, {"factor": "2", "any_country": {"has_origin": "origin_mindwardens", "NOT": {"is_same_value": "prev"}}}, {"factor": "2", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_maniacal_3"}}}, {"factor": "2", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_whisperers_chosen"}}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_psionic_theory"}}}, {"factor": "2", "any_owned_pop_group": {"is_psionic_species": "yes"}}, {"factor": "1.25", "any_owned_pop_group": {"is_latent_psionic_species": "yes"}, "NOT": {"any_owned_pop_group": {"is_psionic_species": "yes"}}}, {"factor": "2", "has_paragon_dlc": "no", "any_owned_leader": {"has_trait": "leader_trait_shroudwalker"}}, {"factor": "0", "AND": {"is_materialist": "yes", "NOR": {"has_tier1or2or3_in_council": {"TRAIT": "leader_trait_expertise_psionics"}, "has_councilor": {"COUNCILOR": "\"councilor_shroudwalker_teacher\""}, "any_owned_pop_group": {"has_psionic_species_trait": "yes"}}}}, {"factor": "0", "has_origin": "origin_endbringers"}, {"factor": "@ap_pending_tech_boost", "has_ascension_perk": "ap_mind_over_matter"}]}],
+      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0", "has_shroud_dlc": "no", "has_ethic": "ethic_gestalt_consciousness"}, {"factor": "0.5", "is_spiritualist": "no"}, {"factor": "2", "has_ethic": "\"ethic_fanatic_spiritualist\""}, {"factor": "4", "has_ethic": "\"ethic_absolute_spiritualist\""}, {"factor": "2", "any_country": {"has_origin": "origin_mindwardens", "NOT": {"is_same_value": "prev"}}}, {"factor": "2", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_maniacal_3"}}}, {"factor": "2", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_whisperers_chosen"}}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_psionic_theory"}}}, {"factor": "2", "any_owned_pop_group": {"is_psionic_species": "yes"}}, {"factor": "1.25", "any_owned_pop_group": {"is_latent_psionic_species": "yes"}, "NOT": {"any_owned_pop_group": {"is_psionic_species": "yes"}}}, {"factor": "2", "has_paragon_dlc": "no", "any_owned_leader": {"has_trait": "leader_trait_shroudwalker"}}, {"factor": "0", "AND": {"is_materialist": "yes", "NOR": {"has_tier1or2or3_in_council": {"TRAIT": "leader_trait_expertise_psionics"}, "has_councilor": {"COUNCILOR": "\"councilor_shroudwalker_teacher\""}, "any_owned_pop_group": {"has_psionic_species_trait": "yes"}}}}, {"factor": "0", "has_origin": "origin_endbringers"}, {"factor": "@ap_pending_tech_boost", "has_ascension_perk": "ap_mind_over_matter"}]}],
       prerequisites: [],
       potential: {"OR": {"has_shroud_dlc": "yes", "NOT": {"has_ethic": "ethic_gestalt_consciousness"}, "is_active_resolution": "resolution_galacticstudies_extradimensional_experimentation", "has_relic": "r_zro_crystal"}, "NOT": {"has_origin": "origin_mindwardens"}}
     },
@@ -5969,7 +6014,7 @@ function getElements() {
       area:'社会学',
       category: '超能力',
       weight: 50,
-      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0", "has_psionic_ascension": "no"}, {"factor": "0.50", "NOT": {"has_trait_in_council": {"TRAIT": "leader_trait_expertise_psionics"}}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_telepathy"}}}, {"factor": "2", "has_ethic": "\"ethic_spiritualist\""}, {"factor": "3", "has_ethic": "\"ethic_fanatic_spiritualist\""}, {"factor": "3", "has_paragon_dlc": "no", "any_owned_leader": {"has_trait": "leader_trait_shroudwalker"}}, {"factor": "4", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_maniacal_3"}}}]}],
+      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0", "has_psionic_ascension": "no"}, {"factor": "0.50", "NOT": {"has_trait_in_council": {"TRAIT": "leader_trait_expertise_psionics"}}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_telepathy"}}}, {"factor": "2", "has_ethic": "\"ethic_spiritualist\""}, {"factor": "3", "has_ethic": "\"ethic_fanatic_spiritualist\""}, {"factor": "4", "has_ethic": "\"ethic_absolute_spiritualist\""}, {"factor": "3", "has_paragon_dlc": "no", "any_owned_leader": {"has_trait": "leader_trait_shroudwalker"}}, {"factor": "4", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_maniacal_3"}}}]}],
       prerequisites: ["超能力理論"],
       potential: {"OR": {"has_shroud_dlc": "yes", "NOT": {"has_ethic": "ethic_gestalt_consciousness"}}}
     },
@@ -6224,7 +6269,7 @@ function getElements() {
       area:'社会学',
       category: '統治学',
       weight: 65,
-      weight_modifier: [{"factor": "2", "modifier": [{"factor": "1.25", "has_ethic": "ethic_xenophile"}, {"factor": "2", "has_ethic": "ethic_fanatic_xenophile"}, {"factor": "2", "is_galactic_community_member": "yes"}, {"factor": "0.01", "has_civic": "civic_inwards_perfection"}]}],
+      weight_modifier: [{"factor": "2", "modifier": [{"factor": "1.25", "has_ethic": "ethic_xenophile"}, {"factor": "2", "has_ethic": "ethic_fanatic_xenophile"}, {"factor": "2.75", "has_ethic": "ethic_absolute_xenophile"}, {"factor": "2", "is_galactic_community_member": "yes"}, {"factor": "0.01", "has_civic": "civic_inwards_perfection"}]}],
       prerequisites: ["異星人外交","銀河規模の行政機構"],
       potential: {"is_regular_empire": "yes"}
     },
@@ -6584,7 +6629,7 @@ function getElements() {
       area:'工学',
       category: '材料工学',
       weight: 40,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["複合大顎"],
       potential: {"country_uses_bio_ships": "yes"}
     },
@@ -6884,7 +6929,7 @@ function getElements() {
       area:'工学',
       category: '産業学',
       weight: 40,
-      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0", "has_policy_flag": "robots_outlawed"}, {"factor": "0.5", "OR": {"has_ethic": "\"ethic_fanatic_spiritualist\""}}, {"factor": "2", "is_materialist": "yes"}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_synthetic_workers"}}}, {"factor": "2", "has_origin": "origin_mechanists"}, {"factor": "0.20", "NOR": {"has_trait_in_council": {"TRAIT": "leader_trait_expertise_industry"}}}, {"factor": "@ap_pending_tech_boost", "has_ascension_perk": "ap_synthetic_evolution"}]}],
+      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0", "has_policy_flag": "robots_outlawed"}, {"factor": "0.5", "is_spiritualist": "yes"}, {"factor": "2", "is_materialist": "yes"}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_synthetic_workers"}}}, {"factor": "2", "has_origin": "origin_mechanists"}, {"factor": "0.20", "NOR": {"has_trait_in_council": {"TRAIT": "leader_trait_expertise_industry"}}}, {"factor": "@ap_pending_tech_boost", "has_ascension_perk": "ap_synthetic_evolution"}]}],
       prerequisites: ["人工専門家","銀河規模の行政機構","陽電子AI"],
       potential: {"NOR": {"has_ethic": "\"ethic_gestalt_consciousness\"", "is_individual_machine": "yes"}}
     },
@@ -6944,7 +6989,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 45,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["発展型レールガン"],
       potential: {}
     },
@@ -6959,7 +7004,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 40,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["ガウス砲","実体弾砲台"],
       potential: {}
     },
@@ -6974,7 +7019,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 40,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["発展型レールガン","OR","=","{","戦艦","スティンガー","}"],
       potential: {}
     },
@@ -6989,7 +7034,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 35,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["ガウス砲","メガキャノン"],
       potential: {}
     },
@@ -7004,7 +7049,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 45,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["リッパーキャノン"],
       potential: {}
     },
@@ -7019,7 +7064,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 45,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["改良型対空砲"],
       potential: {}
     },
@@ -7034,7 +7079,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 40,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["量子ミサイル"],
       potential: {"country_uses_bio_ships": "no"}
     },
@@ -7049,7 +7094,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 40,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["スウォームミサイル"],
       potential: {}
     },
@@ -7064,7 +7109,7 @@ function getElements() {
       area:'工学',
       category: '推進システム工学',
       weight: 40,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["装甲魚雷"],
       potential: {"country_uses_bio_ships": "no"}
     },
@@ -7084,6 +7129,21 @@ function getElements() {
       potential: {"has_first_contact_dlc": "yes"}
     },
     classes: 'physics'
+},
+{
+    data: {
+      id: 'tech_ideology_projection_2',
+      name: 'イデオロギーの増幅',
+      tier: 4,
+      cost: 8000,
+      area:'社会学',
+      category: '統治学',
+      weight: 45,
+      weight_modifier: [],
+      prerequisites: ["イデオロギーの投射"],
+      potential: {"has_force_of_will_dlc": "yes"}
+    },
+    classes: 'society'
 },
 {
     data: {
@@ -7364,7 +7424,7 @@ function getElements() {
       area:'物理学',
       category: 'コンピュータ',
       weight: 40,
-      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0.50", "NOR": {"has_trait_in_council": {"TRAIT": "leader_trait_curator"}}}, {"factor": "0.75", "has_ethic": "ethic_pacifist"}, {"factor": "0.65", "has_ethic": "ethic_fanatic_pacifist"}, {"factor": "1.10", "has_ethic": "ethic_militarist"}, {"factor": "1.20", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_synchronized_defences"}}}]}],
+      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0.50", "NOR": {"has_trait_in_council": {"TRAIT": "leader_trait_curator"}}}, {"factor": "0.75", "has_ethic": "ethic_pacifist"}, {"factor": "0.65", "has_ethic": "ethic_fanatic_pacifist"}, {"factor": "0.5", "has_ethic": "ethic_absolute_pacifist"}, {"factor": "1.10", "has_ethic": "ethic_militarist"}, {"factor": "1.20", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.3", "has_ethic": "ethic_absolute_militarist"}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_synchronized_defences"}}}]}],
       prerequisites: ["自己進化論理"],
       potential: {"is_nomadic": "no"}
     },
@@ -7469,7 +7529,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 45,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["X線レーザー"],
       potential: {}
     },
@@ -7484,7 +7544,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 40,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["X線レーザー","OR","=","{","戦艦","スティンガー","}"],
       potential: {}
     },
@@ -7499,7 +7559,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 35,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["ガンマ線レーザー","粒子ランス"],
       potential: {}
     },
@@ -7514,7 +7574,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 45,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["プラズマ加速砲"],
       potential: {}
     },
@@ -7529,7 +7589,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 40,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["位相ディスラプター","OR","=","{","戦艦","スティンガー","}"],
       potential: {}
     },
@@ -7544,7 +7604,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 35,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["アーク放射器"],
       potential: {}
     },
@@ -7559,7 +7619,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 45,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["イオンディスラプター"],
       potential: {}
     },
@@ -7574,7 +7634,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 40,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: ["陽子投射機"],
       potential: {}
     },
@@ -7604,7 +7664,7 @@ function getElements() {
       area:'物理学',
       category: '素粒子物理学',
       weight: 35,
-      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}]}],
+      weight_modifier: [{"modifier": [{"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}]}],
       prerequisites: [],
       potential: {"has_origin": "origin_red_giant", "has_country_flag": "starfire_cannon_unlocked"}
     },
@@ -7649,7 +7709,7 @@ function getElements() {
       area:'社会学',
       category: '生物学',
       weight: 35,
-      weight_modifier: [{"modifier": [{"factor": "0.01", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_individual_machine": "yes", "is_infernal_empire": "yes", "has_origin": "origin_synthetic_fertility"}, "NOR": {"has_country_flag": "non_lithoid_subspecies", "has_valid_civic": "civic_machine_assimilator", "any_owned_planet": {"OR": {"has_any_planet_farming_district": "yes", "has_any_agriculture_zone": "yes"}}}}, {"factor": "0.5", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_infernal_empire": "yes", "AND": {"is_individual_machine": "yes", "NOT": {"has_country_flag": "non_lithoid_subspecies"}}}}, {"factor": "0.50", "NOR": {"has_trait_in_council": {"TRAIT": "leader_trait_curator"}}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_nutrient_replication"}}}, {"factor": "1.25", "has_ethic": "ethic_pacifist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_pacifist"}, {"factor": "2", "has_relic": "r_pox_sample"}, {"factor": "2", "country_uses_bio_ships": "yes"}]}],
+      weight_modifier: [{"modifier": [{"factor": "0.01", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_individual_machine": "yes", "is_infernal_empire": "yes", "has_origin": "origin_synthetic_fertility"}, "NOR": {"has_country_flag": "non_lithoid_subspecies", "has_valid_civic": "civic_machine_assimilator", "any_owned_planet": {"OR": {"has_any_planet_farming_district": "yes", "has_any_agriculture_zone": "yes"}}}}, {"factor": "0.5", "OR": {"is_machine_empire": "yes", "is_lithoid_empire": "yes", "is_infernal_empire": "yes", "AND": {"is_individual_machine": "yes", "NOT": {"has_country_flag": "non_lithoid_subspecies"}}}}, {"factor": "0.50", "NOR": {"has_trait_in_council": {"TRAIT": "leader_trait_curator"}}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_nutrient_replication"}}}, {"factor": "1.25", "has_ethic": "ethic_pacifist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_pacifist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_pacifist"}, {"factor": "2", "has_relic": "r_pox_sample"}, {"factor": "2", "country_uses_bio_ships": "yes"}]}],
       prerequisites: ["ナノ活性化作物"],
       potential: {"is_machine_empire": "no", "is_wilderness_empire": "no"}
     },
@@ -7694,7 +7754,7 @@ function getElements() {
       area:'社会学',
       category: '生物学',
       weight: 45,
-      weight_modifier: [{"modifier": [{"factor": "0", "NOT": {"has_ascension_perk": "ap_engineered_evolution"}}, {"factor": "1.25", "is_hive_empire": "yes"}, {"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "0.10", "NOR": {"has_trait_in_council": {"TRAIT": "leader_trait_curator"}}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_gene_seed_purification"}}}, {"factor": "1.25", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_spark_of_genius_2"}}}, {"factor": "0.5", "is_individual_machine": "yes"}, {"factor": "2", "AND": {"is_individual_machine": "yes", "any_owned_species": {"is_organic_species": "yes"}}}]}],
+      weight_modifier: [{"modifier": [{"factor": "0", "NOT": {"has_ascension_perk": "ap_engineered_evolution"}}, {"factor": "1.25", "is_hive_empire": "yes"}, {"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}, {"factor": "0.10", "NOR": {"has_trait_in_council": {"TRAIT": "leader_trait_curator"}}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_gene_seed_purification"}}}, {"factor": "1.25", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_spark_of_genius_2"}}}, {"factor": "0.5", "is_individual_machine": "yes"}, {"factor": "2", "AND": {"is_individual_machine": "yes", "any_owned_species": {"is_organic_species": "yes"}}}]}],
       prerequisites: ["遺伝子改変"],
       potential: {"NOR": {"is_machine_empire": "yes", "is_natural_design_empire": "yes", "is_individual_machine": "yes", "is_wilderness_empire": "yes"}}
     },
@@ -7709,7 +7769,7 @@ function getElements() {
       area:'社会学',
       category: '生物学',
       weight: 45,
-      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0", "is_machine_empire": "yes"}, {"factor": "1.25", "is_hive_empire": "yes"}, {"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "0.20", "NOR": {"has_trait_in_council": {"TRAIT": "leader_trait_curator"}}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_morphogenetic_field_mastery"}}}, {"factor": "1.25", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_maniacal_3"}}}, {"factor": "1.25", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_spark_of_genius_2"}}}]}],
+      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0", "is_machine_empire": "yes"}, {"factor": "1.25", "is_hive_empire": "yes"}, {"factor": "1.25", "has_ethic": "ethic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.75", "has_ethic": "ethic_absolute_militarist"}, {"factor": "0.20", "NOR": {"has_trait_in_council": {"TRAIT": "leader_trait_curator"}}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_morphogenetic_field_mastery"}}}, {"factor": "1.25", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_maniacal_3"}}}, {"factor": "1.25", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_spark_of_genius_2"}}}]}],
       prerequisites: ["エピジェネティック変化の誘発"],
       potential: {"NOR": {"is_machine_empire": "yes", "is_natural_design_empire": "yes", "is_individual_machine": "yes", "is_wilderness_empire": "yes"}}
     },
@@ -7769,7 +7829,7 @@ function getElements() {
       area:'社会学',
       category: '超能力',
       weight: 40,
-      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0.50", "NOT": {"has_trait_in_council": {"TRAIT": "leader_trait_expertise_psionics"}}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_precognition_interface"}}}, {"factor": "2", "has_ethic": "\"ethic_spiritualist\""}, {"factor": "3", "has_ethic": "\"ethic_fanatic_spiritualist\""}, {"factor": "3", "has_paragon_dlc": "no", "any_owned_leader": {"has_trait": "leader_trait_shroudwalker"}}, {"factor": "2", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_maniacal_3"}}}]}],
+      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0.50", "NOT": {"has_trait_in_council": {"TRAIT": "leader_trait_expertise_psionics"}}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_precognition_interface"}}}, {"factor": "2", "has_ethic": "\"ethic_spiritualist\""}, {"factor": "3", "has_ethic": "\"ethic_fanatic_spiritualist\""}, {"factor": "4", "has_ethic": "\"ethic_absolute_spiritualist\""}, {"factor": "3", "has_paragon_dlc": "no", "any_owned_leader": {"has_trait": "leader_trait_shroudwalker"}}, {"factor": "2", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_maniacal_3"}}}]}],
       prerequisites: ["テレパシー"],
       potential: {"OR": {"has_shroud_dlc": "yes", "NOT": {"has_ethic": "ethic_gestalt_consciousness"}}}
     },
@@ -7784,7 +7844,7 @@ function getElements() {
       area:'社会学',
       category: '超能力',
       weight: 40,
-      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0", "has_psionic_ascension": "no"}, {"factor": "0.50", "NOT": {"has_trait_in_council": {"TRAIT": "leader_trait_expertise_psionics"}}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_thought_enforcement"}}}, {"factor": "2", "is_spiritualist": "yes", "has_ethic": "ethic_authoritarian"}, {"factor": "3", "is_spiritualist": "yes", "has_ethic": "ethic_fanatic_authoritarian"}, {"factor": "2", "has_valid_civic": "civic_police_state"}, {"factor": "3", "has_paragon_dlc": "no", "any_owned_leader": {"has_trait": "leader_trait_shroudwalker"}}, {"factor": "2", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_maniacal_3"}}}, {"factor": "2", "has_shroud_dlc": "yes", "is_gestalt": "yes"}]}],
+      weight_modifier: [{"factor": "0.5", "modifier": [{"factor": "0", "has_psionic_ascension": "no"}, {"factor": "0.50", "NOT": {"has_trait_in_council": {"TRAIT": "leader_trait_expertise_psionics"}}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_thought_enforcement"}}}, {"factor": "2", "is_spiritualist": "yes", "has_ethic": "ethic_authoritarian"}, {"factor": "3", "is_spiritualist": "yes", "has_ethic": "ethic_fanatic_authoritarian"}, {"factor": "4", "is_spiritualist": "yes", "has_ethic": "ethic_absolute_authoritarian"}, {"factor": "2", "has_valid_civic": "civic_police_state"}, {"factor": "3", "has_paragon_dlc": "no", "any_owned_leader": {"has_trait": "leader_trait_shroudwalker"}}, {"factor": "2", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_maniacal_3"}}}, {"factor": "2", "has_shroud_dlc": "yes", "is_gestalt": "yes"}]}],
       prerequisites: ["テレパシー"],
       potential: {"OR": {"has_shroud_dlc": "yes", "NOT": {"has_ethic": "ethic_gestalt_consciousness"}}}
     },
@@ -8783,7 +8843,7 @@ function getElements() {
 {
     data: {
       id: 'tech_fe_dome_1',
-      name: '上空ドローン',
+      name: '上空ドーム',
       tier: 5,
       cost: 70000,
       area:'社会学',
@@ -8805,7 +8865,7 @@ function getElements() {
       category: '統治学',
       weight: 20,
       weight_modifier: [{"modifier": [{"factor": "0", "NOT": {"has_ascension_perk": "ap_cosmogenesis"}}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_fe_dome_2"}}}]}],
-      prerequisites: ["上空ドローン"],
+      prerequisites: ["上空ドーム"],
       potential: {}
     },
     classes: 'society'
@@ -9571,7 +9631,7 @@ function getElements() {
       weight: 20,
       weight_modifier: [{"factor": "0.25", "modifier": [{"factor": "0.5", "is_pacifist": "yes"}, {"factor": "2", "is_militarist": "yes"}, {"factor": "2", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_maniacal_3"}}}, {"factor": "2", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_spark_of_genius_2"}}}, {"factor": "2", "has_galactic_wonders": "yes"}, {"factor": "6", "has_ascension_perk": "ap_master_builders"}, {"factor": "6", "has_ascension_perk": "ap_eternal_vigilance"}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_strategic_coordination"}}}]}],
       prerequisites: ["メガエンジニアリング"],
-      potential: {"has_megacorp": "yes", "is_nomadic": "no"}
+      potential: {"has_megacorp_dlc": "yes", "is_nomadic": "no"}
     },
     classes: 'society'
 },
@@ -9586,7 +9646,7 @@ function getElements() {
       weight: 20,
       weight_modifier: [{"factor": "0.25", "modifier": [{"factor": "0.5", "is_xenophobe": "yes"}, {"factor": "2", "is_xenophile": "yes"}, {"factor": "2", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_maniacal_3"}}}, {"factor": "2", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_spark_of_genius_2"}}}, {"factor": "2", "has_galactic_wonders": "yes"}, {"factor": "6", "has_ascension_perk": "ap_master_builders"}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_interstellar_assembly"}}}]}],
       prerequisites: ["メガエンジニアリング"],
-      potential: {"has_megacorp": "yes", "is_nomadic": "no"}
+      potential: {"has_megacorp_dlc": "yes", "is_nomadic": "no"}
     },
     classes: 'society'
 },
@@ -9601,7 +9661,7 @@ function getElements() {
       weight: 20,
       weight_modifier: [{"factor": "0.25", "modifier": [{"factor": "0.5", "is_militarist": "yes"}, {"factor": "2", "is_pacifist": "yes"}, {"factor": "2", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_maniacal_3"}}}, {"factor": "2", "OR": {"has_trait_in_council": {"TRAIT": "leader_trait_spark_of_genius_2"}}}, {"factor": "2", "has_galactic_wonders": "yes"}, {"factor": "6", "has_ascension_perk": "ap_master_builders"}, {"factor": "6", "has_ascension_perk": "ap_one_vision"}, {"factor": "@federation_perk_factor", "has_federation": "yes", "federation": {"has_federation_perk": "rare_tech_boost", "any_member": {"has_technology": "tech_mega_art"}}}]}],
       prerequisites: ["メガエンジニアリング"],
-      potential: {"has_megacorp": "yes", "is_nomadic": "no"}
+      potential: {"has_megacorp_dlc": "yes", "is_nomadic": "no"}
     },
     classes: 'society'
 },
@@ -9646,7 +9706,7 @@ function getElements() {
       weight: 20,
       weight_modifier: [{"factor": "0"}],
       prerequisites: ["メガエンジニアリング"],
-      potential: {"has_megacorp": "yes", "is_nomadic": "no"}
+      potential: {"has_megacorp_dlc": "yes", "is_nomadic": "no"}
     },
     classes: 'physics'
 },
@@ -9899,7 +9959,7 @@ function getElements() {
       area:'社会学',
       category: '軍事学',
       weight: 20,
-      weight_modifier: [{"modifier": [{"factor": "0", "OR": {"has_valid_civic": "\"civic_machine_terminator\""}}, {"factor": "2", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_militarist"}, {"factor": "2"}, {"factor": "2"}, {"factor": "2"}, {"factor": "0"}, {"factor": "0.5", "has_ethic": "ethic_pacifist"}, {"factor": "0", "is_fanatic_pacifist": "yes"}]}],
+      weight_modifier: [{"modifier": [{"factor": "0", "OR": {"has_valid_civic": "\"civic_machine_terminator\""}}, {"factor": "2.5", "has_ethic": "ethic_absolute_militarist"}, {"factor": "2", "has_ethic": "ethic_fanatic_militarist"}, {"factor": "1.5", "has_ethic": "ethic_militarist"}, {"factor": "2"}, {"factor": "2"}, {"factor": "2"}, {"factor": "0"}, {"factor": "0.5", "has_ethic": "ethic_pacifist"}, {"factor": "0", "is_fanatic_pacifist": "yes"}]}],
       prerequisites: ["銀河戦役"],
       potential: {}
     },
@@ -10455,6 +10515,7 @@ function getElements() {
 { data: { id: 'tech_torpedoes_1_to_tech_torpedoes_2', source: 'tech_torpedoes_1', target: 'tech_torpedoes_2' } },
 { data: { id: 'tech_cloaking_1_to_tech_cloaking_2', source: 'tech_cloaking_1', target: 'tech_cloaking_2' } },
 { data: { id: 'tech_shields_3_to_tech_cloaking_2', source: 'tech_shields_3', target: 'tech_cloaking_2' } },
+{ data: { id: 'tech_galactic_halls_to_tech_ideology_projection_1', source: 'tech_galactic_halls', target: 'tech_ideology_projection_1' } },
 { data: { id: 'tech_gravity_snare_capacity_1_to_tech_gravity_snare_capacity_2', source: 'tech_gravity_snare_capacity_1', target: 'tech_gravity_snare_capacity_2' } },
 { data: { id: 'tech_gravity_wells_to_tech_containment_vessel', source: 'tech_gravity_wells', target: 'tech_containment_vessel' } },
 { data: { id: 'tech_improved_incubators_to_tech_metabolic_gases', source: 'tech_improved_incubators', target: 'tech_metabolic_gases' } },
@@ -10617,6 +10678,7 @@ function getElements() {
 { data: { id: 'tech_torpedoes_2_to_tech_torpedoes_3', source: 'tech_torpedoes_2', target: 'tech_torpedoes_3' } },
 { data: { id: 'tech_cloaking_2_to_tech_cloaking_3', source: 'tech_cloaking_2', target: 'tech_cloaking_3' } },
 { data: { id: 'tech_shields_4_to_tech_cloaking_3', source: 'tech_shields_4', target: 'tech_cloaking_3' } },
+{ data: { id: 'tech_ideology_projection_1_to_tech_ideology_projection_2', source: 'tech_ideology_projection_1', target: 'tech_ideology_projection_2' } },
 { data: { id: 'tech_gravity_snare_capacity_2_to_tech_gravity_snare_capacity_3', source: 'tech_gravity_snare_capacity_2', target: 'tech_gravity_snare_capacity_3' } },
 { data: { id: 'tech_controlled_mutations_to_tech_controlled_mutations_2', source: 'tech_controlled_mutations', target: 'tech_controlled_mutations_2' } },
 { data: { id: 'tech_controlled_mutations_2_to_tech_unique_mutation_restorative_enzymes', source: 'tech_controlled_mutations_2', target: 'tech_unique_mutation_restorative_enzymes' } },

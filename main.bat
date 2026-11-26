@@ -1,4 +1,5 @@
 @echo off
+chcp 65001
 
 rem asciidocフォルダとdocsフォルダを削除する
 rd /s /q tmp
@@ -20,7 +21,7 @@ robocopy staticfile\js docs\js *.js /S
 robocopy staticfile\yaml docs *.yml /S
 
 rem Stellaris File To AsciiDoc
-python -m src.main
+python -u -m src.main
 IF ERRORLEVEL 1 GOTO ERR
 
 rem AsciiDoc To Html

@@ -57,6 +57,9 @@ def _write_file(leader_traits: list[Trait]) -> None:
 
 def _write_data(wf: TextIO, leader_traits: list[Trait]) -> None:
     for leader_trait in leader_traits:
+        #print("----" + leader_trait.obj_id)
+        #pprint.pprint(vars(leader_trait), indent=4, width=1)
+
         wf.writelines(settings.TEMPLATE_LEADER_TRAITS_DATA.format(
             key=leader_trait.obj_id,
             name=leader_trait.name,

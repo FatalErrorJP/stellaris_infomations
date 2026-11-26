@@ -5,8 +5,8 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="generator" content="Asciidoctor 2.0.23">
-<meta name="author" content="最終更新日: 2026-10-04 14:48:28 +0900">
-<title>リーダー特性一覧 Verv4.5.1</title>
+<meta name="author" content="最終更新日: 2026-11-26 20:44:53 +0900">
+<title>リーダー特性一覧 Verv4.6.0</title>
 <link rel="stylesheet" href="./css/leader_traits.css">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CPZ4W026XM"></script>
@@ -20,9 +20,9 @@
 </head>
 <body class="article">
 <div id="header">
-<h1>リーダー特性一覧 Verv4.5.1</h1>
+<h1>リーダー特性一覧 Verv4.6.0</h1>
 <div class="details">
-<span id="author" class="author">最終更新日: 2026-10-04 14:48:28 +0900</span><br>
+<span id="author" class="author">最終更新日: 2026-11-26 20:44:53 +0900</span><br>
 </div>
 </div>
 <div id="content">
@@ -2501,7 +2501,7 @@ leader_trait_lethargic_2<br></p>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>{
-  "FROM": {
+  "FROM?": {
     "is_nomadic": "no"
   },
   "OR": {
@@ -5870,7 +5870,7 @@ custom_tooltip:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
-・envoy_improve_relations_mult(使節による関係改善活動) = 0.5<br>
+・envoy_improve_relations_mult(関係改善活動の効果) = 0.5<br>
 <br>
 評議会(条件あり):<br>
 ・条件：{"owner": {"is_nomadic": "yes"}}<br>
@@ -5931,7 +5931,7 @@ custom_tooltip:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
-・envoy_improve_relations_mult(使節による関係改善活動) = 1<br>
+・envoy_improve_relations_mult(関係改善活動の効果) = 1<br>
 <br>
 評議会(条件あり):<br>
 ・条件：{"owner": {"is_nomadic": "yes"}}<br>
@@ -8296,8 +8296,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>本人(条件あり):<br>
 ・条件：{"is_councilor": "no"}<br>
-・show_if_not_potential = yes()<br>
-・not_potential_override_text_key = adventurous_spirit_on_council(§Rこの特性は、 リーダーが評議会の一員の場合は効果を発揮しない。§!)<br>
+・show_if_trigger_false = yes()<br>
+・trigger_false_key_override = adventurous_spirit_on_council(§Rこの特性は、 リーダーが評議会の一員の場合は効果を発揮しない。§!)<br>
 ・leaders_upkeep_mult(リーダー維持費) = -0.1<br>
 <br>
 custom_tooltip_with_modifiers:<br></p>
@@ -8356,8 +8356,8 @@ custom_tooltip_with_modifiers:<br></p>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>本人(条件あり):<br>
 ・条件：{"is_councilor": "no"}<br>
-・show_if_not_potential = yes()<br>
-・not_potential_override_text_key = adventurous_spirit_on_council(§Rこの特性は、 リーダーが評議会の一員の場合は効果を発揮しない。§!)<br>
+・show_if_trigger_false = yes()<br>
+・trigger_false_key_override = adventurous_spirit_on_council(§Rこの特性は、 リーダーが評議会の一員の場合は効果を発揮しない。§!)<br>
 ・leaders_upkeep_mult(リーダー維持費) = -0.25<br>
 ・species_leader_exp_gain = 0.05<br>
 <br>
@@ -8411,8 +8411,8 @@ custom_tooltip_with_modifiers:<br></p>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>本人(条件あり):<br>
 ・条件：{"is_councilor": "no"}<br>
-・show_if_not_potential = yes()<br>
-・not_potential_override_text_key = adventurous_spirit_on_council(§Rこの特性は、 リーダーが評議会の一員の場合は効果を発揮しない。§!)<br>
+・show_if_trigger_false = yes()<br>
+・trigger_false_key_override = adventurous_spirit_on_council(§Rこの特性は、 リーダーが評議会の一員の場合は効果を発揮しない。§!)<br>
 ・leaders_upkeep_mult(リーダー維持費) = -0.25<br>
 ・species_leader_exp_gain = 0.1<br>
 <br>
@@ -9133,7 +9133,7 @@ leader_trait_stubborn_2<br></p>
 ・pop_happiness(POP幸福度が VALUE|Y COMPAREである) = 0.03<br>
 <br>
 ・条件：{"exists": "owner", "owner": {"has_civic": "civic_dystopian_society"}}<br>
-・pop_cat_ruler_happiness(精鋭の幸福度) = 0.05<br>
+・pop_cat_ruler_happiness([pop_cat_ruler.GetIcon][pop_cat_ruler.GetName]の幸福度) = 0.05<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -9192,7 +9192,7 @@ leader_trait_tyrannical_2<br></p>
 ・pop_happiness(POP幸福度が VALUE|Y COMPAREである) = 0.075<br>
 <br>
 ・条件：{"exists": "owner", "owner": {"has_civic": "civic_dystopian_society"}}<br>
-・pop_cat_ruler_happiness(精鋭の幸福度) = 0.10<br>
+・pop_cat_ruler_happiness([pop_cat_ruler.GetIcon][pop_cat_ruler.GetName]の幸福度) = 0.10<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -9228,9 +9228,7 @@ leader_trait_tyrannical_2<br></p>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>leader_trait_gifted</p>
 </div></div></td>
-<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
-<p>才能者</p>
-</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>yes</p>
 </div></div></td>
@@ -9254,7 +9252,15 @@ leader_trait_tyrannical_2<br></p>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>{
-  "add_age": "value:percent_of_leader_lifespan|PERCENT|-25|",
+  "if": {
+    "limit": {
+      "is_in_training": "no",
+      "NOT": {
+        "has_leader_flag": "leader_golden_generation"
+      }
+    },
+    "add_age": "value:percent_of_leader_lifespan|PERCENT|-25|"
+  },
   "random_list": {
     "1": {
       "set_random_scientist_background_effect": "yes"
@@ -9321,7 +9327,7 @@ leader_trait_tyrannical_2<br></p>
 <p>yes</p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
-<p>才能者<br></p>
+<p>[triggered_gifted_name]<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>no</p>
@@ -11748,7 +11754,7 @@ trait_ruler_feedback_loop_2<br></p>
 <p>basic</p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
-<p>リーダーアサイン時:<br>
+<p>惑星:<br>
 ・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.10<br>
 ・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.10<br>
 ・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 0.10<br>
@@ -14879,10 +14885,10 @@ custom_tooltip_with_modifiers:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>惑星:<br>
-・planet_jobs_alloys_produces_mult(£job£ 職業からの£alloys£ 合金) = 0.1<br>
+・planet_jobs_alloys_produces_mult(£job£ 職業による £alloys£ 合金) = 0.1<br>
 <br>
 セクター:<br>
-・planet_jobs_alloys_produces_mult(£job£ 職業からの£alloys£ 合金) = 0.05<br>
+・planet_jobs_alloys_produces_mult(£job£ 職業による £alloys£ 合金) = 0.05<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §Y総督の関心事項は1つしか選択できない。§!</p>
@@ -14938,10 +14944,10 @@ custom_tooltip_with_modifiers:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>惑星:<br>
-・planet_jobs_alloys_produces_mult(£job£ 職業からの£alloys£ 合金) = 0.2<br>
+・planet_jobs_alloys_produces_mult(£job£ 職業による £alloys£ 合金) = 0.2<br>
 <br>
 セクター:<br>
-・planet_jobs_alloys_produces_mult(£job£ 職業からの£alloys£ 合金) = 0.1<br>
+・planet_jobs_alloys_produces_mult(£job£ 職業による £alloys£ 合金) = 0.1<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §Y総督の関心事項は1つしか選択できない。§!</p>
@@ -14993,10 +14999,10 @@ custom_tooltip_with_modifiers:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>惑星:<br>
-・planet_jobs_alloys_produces_mult(£job£ 職業からの£alloys£ 合金) = 0.35<br>
+・planet_jobs_alloys_produces_mult(£job£ 職業による £alloys£ 合金) = 0.35<br>
 <br>
 セクター:<br>
-・planet_jobs_alloys_produces_mult(£job£ 職業からの£alloys£ 合金) = 0.175<br>
+・planet_jobs_alloys_produces_mult(£job£ 職業による £alloys£ 合金) = 0.175<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §Y総督の関心事項は1つしか選択できない。§!</p>
@@ -15048,10 +15054,10 @@ custom_tooltip_with_modifiers:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>惑星:<br>
-・planet_jobs_consumer_goods_produces_mult(£job£ 職業からの£consumer_goods£ 消費財) = 0.1<br>
+・planet_jobs_consumer_goods_produces_mult(£job£ 職業による £consumer_goods£ 消費財) = 0.1<br>
 <br>
 セクター:<br>
-・planet_jobs_consumer_goods_produces_mult(£job£ 職業からの£consumer_goods£ 消費財) = 0.05<br>
+・planet_jobs_consumer_goods_produces_mult(£job£ 職業による £consumer_goods£ 消費財) = 0.05<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §Y総督の関心事項は1つしか選択できない。§!</p>
@@ -15111,10 +15117,10 @@ custom_tooltip_with_modifiers:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>惑星:<br>
-・planet_jobs_consumer_goods_produces_mult(£job£ 職業からの£consumer_goods£ 消費財) = 0.2<br>
+・planet_jobs_consumer_goods_produces_mult(£job£ 職業による £consumer_goods£ 消費財) = 0.2<br>
 <br>
 セクター:<br>
-・planet_jobs_consumer_goods_produces_mult(£job£ 職業からの£consumer_goods£ 消費財) = 0.1<br>
+・planet_jobs_consumer_goods_produces_mult(£job£ 職業による £consumer_goods£ 消費財) = 0.1<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §Y総督の関心事項は1つしか選択できない。§!</p>
@@ -15166,10 +15172,10 @@ custom_tooltip_with_modifiers:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>惑星:<br>
-・planet_jobs_consumer_goods_produces_mult(£job£ 職業からの£consumer_goods£ 消費財) = 0.35<br>
+・planet_jobs_consumer_goods_produces_mult(£job£ 職業による £consumer_goods£ 消費財) = 0.35<br>
 <br>
 セクター:<br>
-・planet_jobs_consumer_goods_produces_mult(£job£ 職業からの£consumer_goods£ 消費財) = 0.175<br>
+・planet_jobs_consumer_goods_produces_mult(£job£ 職業による £consumer_goods£ 消費財) = 0.175<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §Y総督の関心事項は1つしか選択できない。§!</p>
@@ -15664,10 +15670,10 @@ custom_tooltip_with_modifiers:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>惑星:<br>
-・planet_jobs_worker_produces_mult([GetWorker]POPの資源産出) = 0.05<br>
+・planet_jobs_worker_produces_mult([pop_cat_worker.GetIcon][pop_cat_worker.GetNamePlural]POPの資源産出) = 0.05<br>
 <br>
 セクター:<br>
-・planet_jobs_worker_produces_mult([GetWorker]POPの資源産出) = 0.025<br>
+・planet_jobs_worker_produces_mult([pop_cat_worker.GetIcon][pop_cat_worker.GetNamePlural]POPの資源産出) = 0.025<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -15720,12 +15726,12 @@ custom_tooltip_with_modifiers:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>惑星:<br>
-・planet_jobs_worker_produces_mult([GetWorker]POPの資源産出) = 0.1<br>
-・planet_jobs_specialist_produces_mult([GetSpecialist]POPの資源産出) = 0.05<br>
+・planet_jobs_worker_produces_mult([pop_cat_worker.GetIcon][pop_cat_worker.GetNamePlural]POPの資源産出) = 0.1<br>
+・planet_jobs_specialist_produces_mult([pop_cat_specialist.GetIcon][pop_cat_specialist.GetNamePlural]POPの資源産出) = 0.05<br>
 <br>
 セクター:<br>
-・planet_jobs_worker_produces_mult([GetWorker]POPの資源産出) = 0.05<br>
-・planet_jobs_specialist_produces_mult([GetSpecialist]POPの資源産出) = 0.025<br>
+・planet_jobs_worker_produces_mult([pop_cat_worker.GetIcon][pop_cat_worker.GetNamePlural]POPの資源産出) = 0.05<br>
+・planet_jobs_specialist_produces_mult([pop_cat_specialist.GetIcon][pop_cat_specialist.GetNamePlural]POPの資源産出) = 0.025<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -15775,12 +15781,12 @@ custom_tooltip_with_modifiers:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>惑星:<br>
-・planet_jobs_worker_produces_mult([GetWorker]POPの資源産出) = 0.15<br>
-・planet_jobs_specialist_produces_mult([GetSpecialist]POPの資源産出) = 0.1<br>
+・planet_jobs_worker_produces_mult([pop_cat_worker.GetIcon][pop_cat_worker.GetNamePlural]POPの資源産出) = 0.15<br>
+・planet_jobs_specialist_produces_mult([pop_cat_specialist.GetIcon][pop_cat_specialist.GetNamePlural]POPの資源産出) = 0.1<br>
 <br>
 セクター:<br>
-・planet_jobs_worker_produces_mult([GetWorker]POPの資源産出) = 0.075<br>
-・planet_jobs_specialist_produces_mult([GetSpecialist]POPの資源産出) = 0.05<br>
+・planet_jobs_worker_produces_mult([pop_cat_worker.GetIcon][pop_cat_worker.GetNamePlural]POPの資源産出) = 0.075<br>
+・planet_jobs_specialist_produces_mult([pop_cat_specialist.GetIcon][pop_cat_specialist.GetNamePlural]POPの資源産出) = 0.05<br>
 <br>
 惑星(条件あり):<br>
 ・条件：{"trait_is_gestalt_check": "no"}<br>
@@ -16026,11 +16032,11 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>惑星:<br>
 ・planet_jobs_ruler_produces_mult(精鋭POPの資源産出) = 0.5<br>
-・pop_cat_ruler_political_power(精鋭の政治力) = 0.15<br>
+・pop_cat_ruler_political_power([pop_cat_ruler.GetIcon][pop_cat_ruler.GetName]の政治力) = 0.15<br>
 <br>
 セクター:<br>
 ・planet_jobs_ruler_produces_mult(精鋭POPの資源産出) = 0.25<br>
-・pop_cat_ruler_political_power(精鋭の政治力) = 0.075<br>
+・pop_cat_ruler_political_power([pop_cat_ruler.GetIcon][pop_cat_ruler.GetName]の政治力) = 0.075<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -16092,14 +16098,14 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>惑星(条件あり):<br>
 ・条件：{"trait_is_individual_machine_check": "no"}<br>
-・planet_jobs_worker_produces_mult([GetWorker]POPの資源産出) = 0.25<br>
+・planet_jobs_worker_produces_mult([pop_cat_worker.GetIcon][pop_cat_worker.GetNamePlural]POPの資源産出) = 0.25<br>
 ・pop_slave_bonus_workforce_mult(奴隷の職業効率) = 0.25<br>
 ・planet_pops_upkeep_mult(POP維持費) = -0.35<br>
 ・pop_happiness(POP幸福度が VALUE|Y COMPAREである) = -0.1<br>
 ・logistic_growth_mult(POPの成長速度) = -0.05<br>
 <br>
 ・条件：{"trait_is_individual_machine_check": "yes"}<br>
-・planet_jobs_worker_produces_mult([GetWorker]POPの資源産出) = 0.25<br>
+・planet_jobs_worker_produces_mult([pop_cat_worker.GetIcon][pop_cat_worker.GetNamePlural]POPの資源産出) = 0.25<br>
 ・pop_slave_bonus_workforce_mult(奴隷の職業効率) = 0.25<br>
 ・planet_pops_upkeep_mult(POP維持費) = -0.35<br>
 ・pop_happiness(POP幸福度が VALUE|Y COMPAREである) = -0.1<br>
@@ -16107,14 +16113,14 @@ custom_tooltip_with_modifiers:<br>
 <br>
 セクター(条件あり):<br>
 ・条件：{"trait_is_individual_machine_check": "no"}<br>
-・planet_jobs_worker_produces_mult([GetWorker]POPの資源産出) = 0.125<br>
+・planet_jobs_worker_produces_mult([pop_cat_worker.GetIcon][pop_cat_worker.GetNamePlural]POPの資源産出) = 0.125<br>
 ・pop_slave_bonus_workforce_mult(奴隷の職業効率) = 0.125<br>
 ・planet_pops_upkeep_mult(POP維持費) = -0.175<br>
 ・pop_happiness(POP幸福度が VALUE|Y COMPAREである) = -0.05<br>
 ・logistic_growth_mult(POPの成長速度) = -0.025<br>
 <br>
 ・条件：{"trait_is_individual_machine_check": "yes"}<br>
-・planet_jobs_worker_produces_mult([GetWorker]POPの資源産出) = 0.125<br>
+・planet_jobs_worker_produces_mult([pop_cat_worker.GetIcon][pop_cat_worker.GetNamePlural]POPの資源産出) = 0.125<br>
 ・pop_slave_bonus_workforce_mult(奴隷の職業効率) = 0.125<br>
 ・planet_pops_upkeep_mult(POP維持費) = -0.175<br>
 ・pop_happiness(POP幸福度が VALUE|Y COMPAREである) = -0.05<br>
@@ -16552,13 +16558,13 @@ leader_trait_reclusive_2<br></p>
 <p>惑星:<br>
 ・pop_category_workers_unity_produces_add(£pop_cat_worker£ 労働者からの£unity£ 統合力) = 0.5<br>
 ・pop_category_specialists_unity_produces_add(£pop_cat_specialist£ 専門家からの£unity£ 統合力) = 0.5<br>
-・pop_category_rulers_unity_produces_add(£pop_cat_ruler£ 精鋭からの£unity£ 統合力) = 0.5<br>
+・pop_category_rulers_unity_produces_add([pop_cat_ruler.GetIcon][pop_cat_ruler.GetNamePlural]からの £unity£ 統合力) = 0.5<br>
 ・pop_happiness(POP幸福度が VALUE|Y COMPAREである) = 0.05<br>
 <br>
 セクター:<br>
 ・pop_category_workers_unity_produces_add(£pop_cat_worker£ 労働者からの£unity£ 統合力) = 0.25<br>
 ・pop_category_specialists_unity_produces_add(£pop_cat_specialist£ 専門家からの£unity£ 統合力) = 0.25<br>
-・pop_category_rulers_unity_produces_add(£pop_cat_ruler£ 精鋭からの£unity£ 統合力) = 0.25<br>
+・pop_category_rulers_unity_produces_add([pop_cat_ruler.GetIcon][pop_cat_ruler.GetNamePlural]からの £unity£ 統合力) = 0.25<br>
 ・pop_happiness(POP幸福度が VALUE|Y COMPAREである) = 0.05<br>
 <br></p>
 </div></div></td>
@@ -17481,7 +17487,7 @@ leader_trait_righteous_2<br></p>
 <p>basic</p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
-<p>リーダーアサイン時:<br>
+<p>惑星:<br>
 ・planet_crime_no_happiness_mult(逸脱性) = 0.1<br>
 ・planet_jobs_unity_produces_mult(£job£ 職業からの£unity£ 統合力) = 0.1<br>
 ・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.1<br>
@@ -20419,7 +20425,7 @@ leader_trait_paranoid_2<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
-・scientist_exp_gain(£scientist£ 科学者 獲得経験値) = 0.05<br>
+・scientist_exp_gain(£scientist£ 科学者 獲得経験値) = 0.05<br>
 ・ship_archaeological_site_clues_add(考古学スキル) = 1<br>
 <br></p>
 </div></div></td>
@@ -20473,7 +20479,7 @@ leader_trait_paranoid_2<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
-・scientist_exp_gain(£scientist£ 科学者 獲得経験値) = 0.15<br>
+・scientist_exp_gain(£scientist£ 科学者 獲得経験値) = 0.15<br>
 ・ship_archaeological_site_clues_add(考古学スキル) = 1<br>
 <br></p>
 </div></div></td>
@@ -20524,7 +20530,7 @@ leader_trait_paranoid_2<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
-・scientist_exp_gain(£scientist£ 科学者 獲得経験値) = 0.25<br>
+・scientist_exp_gain(£scientist£ 科学者 獲得経験値) = 0.25<br>
 ・ship_archaeological_site_clues_add(考古学スキル) = 2<br>
 <br></p>
 </div></div></td>
@@ -23716,7 +23722,7 @@ triggered_desc:<br>
 ・ship_anomaly_research_speed_mult = 0.25<br>
 <br>
 custom_tooltip_with_modifiers:<br>
-アノマリーの研究時：\n        すべての£scientist£ 科学者の経験値§G+300§!</p>
+アノマリーの研究時：\n        すべての£scientist£ 科学者の経験値§G+300§!</p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>no</p>
@@ -25091,12 +25097,12 @@ leader_trait_collaborator_3<br></p>
 ・leader_trait_selection_options_add(リーダーの特性の追加選択肢) = 1<br>
 <br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_pops_upkeep_mult(POP維持費) = -0.10<br>
 ・pop_amenities_usage_mult(POPの快適度使用量) = -0.10<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_pops_upkeep_mult(POP維持費) = -0.05<br>
 ・pop_amenities_usage_mult(POPの快適度使用量) = -0.05<br>
 <br>
@@ -25181,6 +25187,9 @@ leader_trait_collaborator_3<br></p>
 ・条件：{"is_ruler": "no", "leader_class": "scientist"}<br>
 ・ship_anomaly_generation_chance_mult(アノマリー発見率) = 0.25<br>
 <br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・ship_cultural_envoy_consumer_goods_upkeep_mult(£consumer_goods£ 維持費：[GetCulturalEnvoyNamePlural]) = -0.10<br>
+<br>
 本人(条件あり):<br>
 ・条件：{"is_ruler": "no", "leader_class": "commander"}<br>
 ・planet_combat_width_add(惑星の戦闘正面幅) = 2<br>
@@ -25193,21 +25202,21 @@ leader_trait_collaborator_3<br></p>
 ・leaders_upkeep_mult(リーダー維持費) = -0.25<br>
 <br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.10<br>
 ・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.10<br>
 ・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 0.10<br>
 <br>
-・条件：{"is_ruler": "no", "owner": {"is_machine_empire": "yes"}}<br>
+・条件：{"leader_can_govern": "yes", "owner": {"is_machine_empire": "yes"}}<br>
 ・planet_pop_assembly_mult(機械POP製造速度) = 0.2<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.05<br>
 ・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.05<br>
 ・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 0.05<br>
 <br>
-・条件：{"is_ruler": "no", "owner": {"is_machine_empire": "yes"}}<br>
+・条件：{"leader_can_govern": "yes", "owner": {"is_machine_empire": "yes"}}<br>
 ・planet_pop_assembly_mult(機械POP製造速度) = 0.1<br>
 <br>
 艦隊(条件あり):<br>
@@ -25232,6 +25241,10 @@ leader_trait_collaborator_3<br></p>
 ・条件：{"is_ruler": "yes", "owner": {"is_gestalt": "yes"}}<br>
 ・planet_pops_cyborgs_upkeep_mult(サイボーグの維持費) = -0.35<br>
 ・planet_jobs_complex_drone_produces_mult(複雑ドローンの産出) = 0.15<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・ideological_resistance_vs_rival_mult(宿敵のイデオロギーに対する抵抗) = 0.05<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -25294,17 +25307,20 @@ leader_trait_collaborator_3<br></p>
 ・条件：{"has_astral_planes_dlc": "yes", "is_ruler": "no", "leader_class": "scientist"}<br>
 ・ship_astral_rift_speed_mult(天体の裂け目の探索速度) = 0.10<br>
 <br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・cultural_envoy_opinion_loss_mult(イデオロギーの転向による態度の悪化) = -0.10<br>
+<br>
 本人(条件あり):<br>
 ・条件：{"exists": "owner", "owner": {"has_edict": "subsidized_identity_backups"}}<br>
 ・leader_lifespan_add(リーダーの寿命) = 20<br>
 ・species_leader_exp_gain = 0.10<br>
 <br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・robotic_pop_bonus_workforce_mult(機械POPと機械知性POPの職業効率：) = 0.05<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・robotic_pop_bonus_workforce_mult(機械POPと機械知性POPの職業効率：) = 0.025<br>
 <br>
 艦隊(条件あり):<br>
@@ -25328,6 +25344,10 @@ leader_trait_collaborator_3<br></p>
 評議会(条件あり):<br>
 ・条件：{"is_ruler": "yes"}<br>
 ・planet_pop_assembly_add(月間機械POP製造) = 1<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・ideological_strength_malus_mult(イデオロギー強度によるマイナス効果) = -0.10<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -25397,16 +25417,20 @@ leader_trait_collaborator_3<br></p>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
 本人(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・cultural_envoy_leader_exp_gain_mult(イデオロギーの転向による経験値) = 0.10<br>
+・mult = value:transcended_psionic_multiplier<br>
+<br>
 ・条件：{"exists": "owner", "owner": {"is_transcendent_authority": "yes"}}<br>
 ・leader_lifespan_add(リーダーの寿命) = 60<br>
 <br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_jobs_unity_produces_mult(£job£ 職業からの£unity£ 統合力) = 0.10<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_jobs_unity_produces_mult(£job£ 職業からの£unity£ 統合力) = 0.05<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
@@ -25451,6 +25475,11 @@ leader_trait_collaborator_3<br></p>
 <br>
 ・条件：{"exists": "owner", "owner": {"is_transcendent_authority": "yes"}}<br>
 ・council_agenda_progress_speed(評議会の方針の進行速度) = @transcendent_psionic_leader_speed_mult<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・advocate_ideological_strength_mult(布教者によるイデオロギー強度) = 0.10<br>
+・mult = value:transcended_psionic_multiplier<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -25515,13 +25544,17 @@ leader_trait_collaborator_3<br></p>
 ・ship_astral_rift_clues_add(天体の裂け目のスキル) = 2<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・cultural_envoy_conversion_rate_add(月間のイデオロギーが転向したPOP数) = 6<br>
+・mult = value:transcended_psionic_multiplier<br>
+<br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_jobs_unity_produces_mult(£job£ 職業からの£unity£ 統合力) = 0.20<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_jobs_unity_produces_mult(£job£ 職業からの£unity£ 統合力) = 0.10<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
@@ -25563,6 +25596,11 @@ leader_trait_collaborator_3<br></p>
 <br>
 ・条件：{"is_ruler": "yes"}<br>
 ・country_ruler_influence_produces_add(毎月の影響力) = 1.0<br>
+・mult = value:transcended_psionic_multiplier<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・advocate_ideological_strength_mult(布教者によるイデオロギー強度) = 0.15<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br></p>
 </div></div></td>
@@ -25621,6 +25659,10 @@ leader_trait_collaborator_3<br></p>
 ・science_ship_survey_speed = 0.20<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・cultural_envoy_conversion_rate_add(月間のイデオロギーが転向したPOP数) = 6<br>
+・mult = value:transcended_psionic_multiplier<br>
+<br>
 本人(条件あり):<br>
 ・条件：{"is_ruler": "no", "leader_class": "scientist"}<br>
 ・leader_scientists_volatile_motes_produces_add(月間£volatile_motes£ 揮発性粉末産出量) = 2<br>
@@ -25629,13 +25671,13 @@ leader_trait_collaborator_3<br></p>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・logistic_growth_mult(POPの成長速度) = 0.05<br>
 ・planet_jobs_produces_mult(£job£ 職業からの資源) = 0.05<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・logistic_growth_mult(POPの成長速度) = 0.025<br>
 ・planet_jobs_produces_mult(£job£ 職業からの資源) = 0.025<br>
 ・mult = value:transcended_psionic_multiplier<br>
@@ -25668,13 +25710,18 @@ leader_trait_collaborator_3<br></p>
 ・条件：{"is_ruler": "yes"}<br>
 ・leader_lifespan_add(リーダーの寿命) = 50<br>
 ・species_leader_exp_gain = 0.20<br>
-・country_official_cap_add(£official£ 役人上限数) = 1<br>
-・country_commander_cap_add(£commander£ 司令官上限数) = 1<br>
-・country_scientist_cap_add(£scientist£ 科学者上限数) = 1<br>
+・country_official_cap_add(£official£ 役人上限数) = 1<br>
+・country_commander_cap_add(£commander£ 司令官上限数) = 1<br>
+・country_scientist_cap_add(£scientist£ 科学者上限数) = 1<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
 ・条件：{"is_ruler": "yes"}<br>
 ・country_ruler_influence_produces_add(毎月の影響力) = 0.5<br>
+・mult = value:transcended_psionic_multiplier<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・advocate_ideological_strength_mult(布教者によるイデオロギー強度) = 0.15<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br></p>
 </div></div></td>
@@ -25733,34 +25780,38 @@ leader_trait_collaborator_3<br></p>
 ・science_ship_survey_speed = 0.20<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・cultural_envoy_conversion_rate_add(月間のイデオロギーが転向したPOP数) = 6<br>
+・mult = value:transcended_psionic_multiplier<br>
+<br>
 本人(条件あり):<br>
 ・条件：{"is_ruler": "no", "leader_class": "scientist"}<br>
 ・leader_scientists_sr_zro_produces_add(月間£sr_zro£ ズィロ産出量) = 2<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_stability_add(安定度) = 5<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
-・条件：{"is_ruler": "no", "trait_is_gestalt_check": "no"}<br>
+・条件：{"leader_can_govern": "yes", "trait_is_gestalt_check": "no"}<br>
 ・pop_slave_bonus_workforce_mult(奴隷の職業効率) = 0.20<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
-・条件：{"is_ruler": "no", "trait_is_gestalt_check": "yes"}<br>
+・条件：{"leader_can_govern": "yes", "trait_is_gestalt_check": "yes"}<br>
 ・pop_cat_simple_drone_bonus_workforce_mult(雑役ドローンの職業効率：) = 0.15<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_stability_add(安定度) = 2.5<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
-・条件：{"is_ruler": "no", "trait_is_gestalt_check": "no"}<br>
+・条件：{"leader_can_govern": "yes", "trait_is_gestalt_check": "no"}<br>
 ・pop_slave_bonus_workforce_mult(奴隷の職業効率) = 0.10<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
-・条件：{"is_ruler": "no", "trait_is_gestalt_check": "yes"}<br>
+・条件：{"leader_can_govern": "yes", "trait_is_gestalt_check": "yes"}<br>
 ・pop_cat_simple_drone_bonus_workforce_mult(雑役ドローンの職業効率：) = 0.075<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
@@ -25805,6 +25856,11 @@ leader_trait_collaborator_3<br></p>
 <br>
 ・条件：{"is_ruler": "yes"}<br>
 ・country_ruler_influence_produces_add(毎月の影響力) = 0.5<br>
+・mult = value:transcended_psionic_multiplier<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・advocate_ideological_strength_mult(布教者によるイデオロギー強度) = 0.15<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br></p>
 </div></div></td>
@@ -25868,25 +25924,29 @@ leader_trait_collaborator_3<br></p>
 ・ship_astral_rift_clues_add(天体の裂け目のスキル) = 1<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・cultural_envoy_conversion_rate_add(月間のイデオロギーが転向したPOP数) = 6<br>
+・mult = value:transcended_psionic_multiplier<br>
+<br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no", "is_gestalt": "no", "exists": "planet", "planet": {"NOT": {"has_knights_zone": "yes"}}}<br>
+・条件：{"leader_can_govern": "yes", "is_gestalt": "no", "exists": "planet", "planet": {"NOT": {"has_knights_zone": "yes"}}}<br>
 ・job_soldier_add([soldier.GetName]の職業枠) = 200<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
-・条件：{"is_ruler": "no", "is_gestalt": "no", "exists": "planet", "planet": {"has_knights_zone": "yes"}}<br>
+・条件：{"leader_can_govern": "yes", "is_gestalt": "no", "exists": "planet", "planet": {"has_knights_zone": "yes"}}<br>
 ・job_knight_add([knight.GetName]の職業枠) = 100<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
-・条件：{"is_ruler": "no", "is_gestalt": "yes"}<br>
+・条件：{"leader_can_govern": "yes", "is_gestalt": "yes"}<br>
 ・job_warrior_drone_add([Owner.GetSoldier]の職業枠) = 200<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no", "is_gestalt": "no"}<br>
+・条件：{"leader_can_govern": "yes", "is_gestalt": "no"}<br>
 ・job_soldier_add([soldier.GetName]の職業枠) = 100<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
-・条件：{"is_ruler": "no", "is_gestalt": "yes"}<br>
+・条件：{"leader_can_govern": "yes", "is_gestalt": "yes"}<br>
 ・job_warrior_drone_add([Owner.GetSoldier]の職業枠) = 100<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
@@ -25924,6 +25984,11 @@ leader_trait_collaborator_3<br></p>
 <br>
 ・条件：{"is_ruler": "yes"}<br>
 ・country_ruler_influence_produces_add(毎月の影響力) = 0.5<br>
+・mult = value:transcended_psionic_multiplier<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・advocate_ideological_strength_mult(布教者によるイデオロギー強度) = 0.15<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br></p>
 </div></div></td>
@@ -25982,24 +26047,28 @@ leader_trait_collaborator_3<br></p>
 ・science_ship_survey_speed = 0.20<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・cultural_envoy_conversion_rate_add(月間のイデオロギーが転向したPOP数) = 6<br>
+・mult = value:transcended_psionic_multiplier<br>
+<br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no", "is_gestalt": "no"}<br>
+・条件：{"leader_can_govern": "yes", "is_gestalt": "no"}<br>
 ・pop_happiness(POP幸福度が VALUE|Y COMPAREである) = 0.15<br>
 ・pop_political_power(POPの政治力) = 0.3<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
-・条件：{"is_ruler": "no", "is_gestalt": "yes"}<br>
+・条件：{"leader_can_govern": "yes", "is_gestalt": "yes"}<br>
 ・planet_crime_no_happiness_mult(逸脱性) = -0.2<br>
 ・planet_stability_add(安定度) = 2<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no", "is_gestalt": "no"}<br>
+・条件：{"leader_can_govern": "yes", "is_gestalt": "no"}<br>
 ・pop_happiness(POP幸福度が VALUE|Y COMPAREである) = 0.075<br>
 ・pop_political_power(POPの政治力) = 0.15<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
-・条件：{"is_ruler": "no", "is_gestalt": "yes"}<br>
+・条件：{"leader_can_govern": "yes", "is_gestalt": "yes"}<br>
 ・planet_crime_no_happiness_mult(逸脱性) = -0.1<br>
 ・planet_stability_add(安定度) = 1<br>
 ・mult = value:transcended_psionic_multiplier<br>
@@ -26048,6 +26117,11 @@ leader_trait_collaborator_3<br></p>
 <br>
 ・条件：{"is_ruler": "yes"}<br>
 ・country_ruler_influence_produces_add(毎月の影響力) = 0.5<br>
+・mult = value:transcended_psionic_multiplier<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・advocate_ideological_strength_mult(布教者によるイデオロギー強度) = 0.15<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br></p>
 </div></div></td>
@@ -26110,15 +26184,19 @@ leader_trait_collaborator_3<br></p>
 ・ship_astral_rift_clues_add(天体の裂け目のスキル) = 3<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・cultural_envoy_conversion_rate_add(月間のイデオロギーが転向したPOP数) = 6<br>
+・mult = value:transcended_psionic_multiplier<br>
+<br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.10<br>
 ・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.10<br>
 ・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 0.10<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.05<br>
 ・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.05<br>
 ・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 0.05<br>
@@ -26153,6 +26231,11 @@ leader_trait_collaborator_3<br></p>
 ・espionage_operation_cost_mult(作戦浸透コスト) = -0.20<br>
 ・country_ruler_influence_produces_add(毎月の影響力) = 1<br>
 ・intel_encryption_add(暗号力) = 1<br>
+・mult = value:transcended_psionic_multiplier<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・advocate_ideological_strength_mult(布教者によるイデオロギー強度) = 0.15<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br></p>
 </div></div></td>
@@ -26258,7 +26341,11 @@ leader_trait_collaborator_3<br></p>
 <p>basic</p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
-<p>custom_tooltip_with_modifiers:<br>
+<p>本人(条件あり):<br>
+・条件：{"owner?": {"has_modifier": "modifier_sow_ideological_doubt_gestalt"}}<br>
+・species_leader_exp_gain = @ideological_doubt_ruler_exp<br>
+<br>
+custom_tooltip_with_modifiers:<br>
 リーダー雇用上限に含まれない。</p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -26359,7 +26446,11 @@ leader_trait_collaborator_3<br></p>
 <p>basic</p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
-<p>custom_tooltip_with_modifiers:<br>
+<p>本人(条件あり):<br>
+・条件：{"owner?": {"has_modifier": "modifier_sow_ideological_doubt_gestalt"}}<br>
+・species_leader_exp_gain = @ideological_doubt_ruler_exp<br>
+<br>
+custom_tooltip_with_modifiers:<br>
 リーダー雇用上限に含まれない。</p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -26620,14 +26711,17 @@ leader_trait_collaborator_3<br></p>
 ・条件：{"has_astral_planes_dlc": "yes", "is_ruler": "no", "leader_class": "scientist"}<br>
 ・ship_astral_rift_speed_mult(天体の裂け目の探索速度) = 0.10<br>
 <br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・ship_speed_mult(亜光速移動速度) = 0.15<br>
+<br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.10<br>
 ・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.10<br>
 ・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 0.10<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.05<br>
 ・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.05<br>
 ・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 0.05<br>
@@ -26654,6 +26748,10 @@ leader_trait_collaborator_3<br></p>
 ・条件：{"is_ruler": "yes"}<br>
 ・country_ruler_influence_produces_add(毎月の影響力) = 0.5<br>
 ・intel_encryption_add(暗号力) = 1<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・ideological_faction_attraction_mult(イデオロギー派閥の魅力) = 0.05<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -27776,11 +27874,11 @@ leader_trait_tyrannical_2<br></p>
 ・ship_anomaly_research_speed_mult = 0.10<br>
 <br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no", "leader_class": "official"}<br>
+・条件：{"leader_can_govern": "yes", "leader_class": "official"}<br>
 ・planet_building_build_speed_mult(インフラの建造速度) = 0.10<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no", "leader_class": "official"}<br>
+・条件：{"leader_can_govern": "yes", "leader_class": "official"}<br>
 ・planet_building_build_speed_mult(インフラの建造速度) = 0.05<br>
 <br>
 艦隊(条件あり):<br>
@@ -28680,7 +28778,7 @@ custom_tooltip_with_modifiers:<br>
 <br>
 惑星(条件あり):<br>
 ・条件：{"trait_is_gestalt_check": "no"}<br>
-・planet_jobs_specialist_produces_mult([GetSpecialist]POPの資源産出) = 0.10<br>
+・planet_jobs_specialist_produces_mult([pop_cat_specialist.GetIcon][pop_cat_specialist.GetNamePlural]POPの資源産出) = 0.10<br>
 ・planet_crime_add([GetCrimeDeviancy]) = -45<br>
 <br>
 ・条件：{"trait_is_gestalt_check": "yes"}<br>
@@ -28691,7 +28789,7 @@ custom_tooltip_with_modifiers:<br>
 <br>
 セクター(条件あり):<br>
 ・条件：{"trait_is_gestalt_check": "no"}<br>
-・planet_jobs_specialist_produces_mult([GetSpecialist]POPの資源産出) = 0.05<br>
+・planet_jobs_specialist_produces_mult([pop_cat_specialist.GetIcon][pop_cat_specialist.GetNamePlural]POPの資源産出) = 0.05<br>
 ・planet_crime_add([GetCrimeDeviancy]) = -22.5<br>
 <br>
 ・条件：{"trait_is_gestalt_check": "yes"}<br>
@@ -29060,12 +29158,12 @@ custom_tooltip_with_modifiers:<br>
 <p>惑星:<br>
 ・planet_jobs_energy_produces_mult(£job£ 職業からの£energy£ エネルギー通貨) = 0.2<br>
 ・planet_jobs_minerals_produces_mult(£job£ 職業からの£minerals£ 鉱物) = 0.2<br>
-・planet_jobs_alloys_produces_mult(£job£ 職業からの£alloys£ 合金) = 0.2<br>
+・planet_jobs_alloys_produces_mult(£job£ 職業による £alloys£ 合金) = 0.2<br>
 <br>
 セクター:<br>
 ・planet_jobs_energy_produces_mult(£job£ 職業からの£energy£ エネルギー通貨) = 0.1<br>
 ・planet_jobs_minerals_produces_mult(£job£ 職業からの£minerals£ 鉱物) = 0.1<br>
-・planet_jobs_alloys_produces_mult(£job£ 職業からの£alloys£ 合金) = 0.1<br>
+・planet_jobs_alloys_produces_mult(£job£ 職業による £alloys£ 合金) = 0.1<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -31141,8 +31239,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
 ・envoys_add = 1<br>
-・envoy_improve_relations_mult(使節による関係改善活動) = 0.05<br>
-・envoy_harm_relations_mult(使節による関係悪化活動) = 0.05<br>
+・envoy_improve_relations_mult(関係改善活動の効果) = 0.05<br>
+・envoy_harm_relations_mult(関係悪化活動の効果) = 0.05<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -31198,8 +31296,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
 ・envoys_add = 2<br>
-・envoy_improve_relations_mult(使節による関係改善活動) = 0.1<br>
-・envoy_harm_relations_mult(使節による関係悪化活動) = 0.1<br>
+・envoy_improve_relations_mult(関係改善活動の効果) = 0.1<br>
+・envoy_harm_relations_mult(関係悪化活動の効果) = 0.1<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -31250,8 +31348,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
 ・envoys_add = 3<br>
-・envoy_improve_relations_mult(使節による関係改善活動) = 0.15<br>
-・envoy_harm_relations_mult(使節による関係悪化活動) = 0.15<br>
+・envoy_improve_relations_mult(関係改善活動の効果) = 0.15<br>
+・envoy_harm_relations_mult(関係悪化活動の効果) = 0.15<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -33938,6 +34036,10 @@ custom_tooltip:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>連邦:<br>
 ・federation_experience_add(毎月の連邦経験値) = 0.25<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・advocate_ideological_strength_mult(布教者によるイデオロギー強度) = @federal_negotiator_advocate_strength_1<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -33999,6 +34101,10 @@ custom_tooltip:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>連邦:<br>
 ・federation_experience_add(毎月の連邦経験値) = 0.50<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・advocate_ideological_strength_mult(布教者によるイデオロギー強度) = @federal_negotiator_advocate_strength_2<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -34049,6 +34155,10 @@ custom_tooltip:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>連邦:<br>
 ・federation_experience_add(毎月の連邦経験値) = 1.00<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・advocate_ideological_strength_mult(布教者によるイデオロギー強度) = @federal_negotiator_advocate_strength_3<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -34103,6 +34213,14 @@ custom_tooltip:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>連邦:<br>
 ・federation_join_malus_mult(連邦加入による団結度へのペナルティ) = -0.05<br>
+<br>
+リーダーアサイン時(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・cultural_envoy_conversion_rate_add(月間のイデオロギーが転向したPOP数) = @federal_greeter_envoy_conversion_1<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・ideological_faction_attraction_mult(イデオロギー派閥の魅力) = @federal_greeter_advocate_attraction_1<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -34164,6 +34282,14 @@ custom_tooltip:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>連邦:<br>
 ・federation_join_malus_mult(連邦加入による団結度へのペナルティ) = -0.10<br>
+<br>
+リーダーアサイン時(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・cultural_envoy_conversion_rate_add(月間のイデオロギーが転向したPOP数) = @federal_greeter_envoy_conversion_2<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・ideological_faction_attraction_mult(イデオロギー派閥の魅力) = @federal_greeter_advocate_attraction_2<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -34214,6 +34340,14 @@ custom_tooltip:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>連邦:<br>
 ・federation_join_malus_mult(連邦加入による団結度へのペナルティ) = -0.15<br>
+<br>
+リーダーアサイン時(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・cultural_envoy_conversion_rate_add(月間のイデオロギーが転向したPOP数) = @federal_greeter_envoy_conversion_3<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・ideological_faction_attraction_mult(イデオロギー派閥の魅力) = @federal_greeter_advocate_attraction_3<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -34268,6 +34402,14 @@ custom_tooltip:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>連邦:<br>
 ・cohesion_ethics_penalty_mult = -0.05<br>
+<br>
+リーダーアサイン時(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・cultural_envoy_opinion_loss_mult(イデオロギーの転向による態度の悪化) = @federal_sweet_talker_envoy_opinion_loss_1<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・ideological_strength_malus_mult(イデオロギー強度によるマイナス効果) = @federal_sweet_talker_advocate_friction_1<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -34329,6 +34471,14 @@ custom_tooltip:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>連邦:<br>
 ・cohesion_ethics_penalty_mult = -0.10<br>
+<br>
+リーダーアサイン時(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・cultural_envoy_opinion_loss_mult(イデオロギーの転向による態度の悪化) = @federal_sweet_talker_envoy_opinion_loss_2<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・ideological_strength_malus_mult(イデオロギー強度によるマイナス効果) = @federal_sweet_talker_advocate_friction_2<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -34379,6 +34529,14 @@ custom_tooltip:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>連邦:<br>
 ・cohesion_ethics_penalty_mult = -0.15<br>
+<br>
+リーダーアサイン時(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・cultural_envoy_opinion_loss_mult(イデオロギーの転向による態度の悪化) = @federal_sweet_talker_envoy_opinion_loss_3<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・ideological_strength_malus_mult(イデオロギー強度によるマイナス効果) = @federal_sweet_talker_advocate_friction_3<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -34434,6 +34592,11 @@ custom_tooltip:<br>
 <p>連邦:<br>
 ・federation_naval_cap_contribution_mult = 0.05<br>
 ・federation_fleet_cap_add(連邦艦隊許容量) = 10<br>
+<br>
+リーダーアサイン時(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・shipclass_cultural_envoy_hull_mult([GetCulturalEnvoyName]の船体値) = @federal_joint_navy_envoy_durability_1<br>
+・shipclass_cultural_envoy_armor_mult([GetCulturalEnvoyName]の装甲値) = @federal_joint_navy_envoy_durability_1<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -34496,6 +34659,11 @@ custom_tooltip:<br>
 <p>連邦:<br>
 ・federation_naval_cap_contribution_mult = 0.15<br>
 ・federation_fleet_cap_add(連邦艦隊許容量) = 25<br>
+<br>
+リーダーアサイン時(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・shipclass_cultural_envoy_hull_mult([GetCulturalEnvoyName]の船体値) = @federal_joint_navy_envoy_durability_2<br>
+・shipclass_cultural_envoy_armor_mult([GetCulturalEnvoyName]の装甲値) = @federal_joint_navy_envoy_durability_2<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -34547,6 +34715,11 @@ custom_tooltip:<br>
 <p>連邦:<br>
 ・federation_naval_cap_contribution_mult = 0.25<br>
 ・federation_fleet_cap_add(連邦艦隊許容量) = 50<br>
+<br>
+リーダーアサイン時(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes"}<br>
+・shipclass_cultural_envoy_hull_mult([GetCulturalEnvoyName]の船体値) = @federal_joint_navy_envoy_durability_3<br>
+・shipclass_cultural_envoy_armor_mult([GetCulturalEnvoyName]の装甲値) = @federal_joint_navy_envoy_durability_3<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -35201,13 +35374,13 @@ custom_tooltip:<br>
 <br>
 惑星(条件あり):<br>
 ・条件：{"leader_class": "official"}<br>
-・planet_jobs_specialist_produces_mult([GetSpecialist]POPの資源産出) = 0.2<br>
+・planet_jobs_specialist_produces_mult([pop_cat_specialist.GetIcon][pop_cat_specialist.GetNamePlural]POPの資源産出) = 0.2<br>
 ・planet_jobs_upkeep_mult(£job£ 職業の維持費) = -0.1<br>
 ・job_archivist_add(記録者の職業枠) = 400<br>
 <br>
 セクター(条件あり):<br>
 ・条件：{"leader_class": "official"}<br>
-・planet_jobs_specialist_produces_mult([GetSpecialist]POPの資源産出) = 0.1<br>
+・planet_jobs_specialist_produces_mult([pop_cat_specialist.GetIcon][pop_cat_specialist.GetNamePlural]POPの資源産出) = 0.1<br>
 ・planet_jobs_upkeep_mult(£job£ 職業の維持費) = -0.05<br>
 ・job_archivist_add(記録者の職業枠) = 200<br>
 <br>
@@ -35299,7 +35472,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>軍国主義<br>
-狂信的な軍国主義<br></p>
+狂信的な軍国主義<br>
+絶対的軍国主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -35470,7 +35644,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>軍国主義<br>
-狂信的な軍国主義<br></p>
+狂信的な軍国主義<br>
+絶対的軍国主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -35615,9 +35790,9 @@ custom_tooltip_with_modifiers:<br>
 <p>評議会:<br>
 ・species_leader_exp_gain = 0.10<br>
 ・leaders_upkeep_mult(リーダー維持費) = -0.10<br>
-・country_official_cap_add(£official£ 役人上限数) = 1<br>
-・country_commander_cap_add(£commander£ 司令官上限数) = 1<br>
-・country_scientist_cap_add(£scientist£ 科学者上限数) = 1<br>
+・country_official_cap_add(£official£ 役人上限数) = 1<br>
+・country_commander_cap_add(£commander£ 司令官上限数) = 1<br>
+・country_scientist_cap_add(£scientist£ 科学者上限数) = 1<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §G啓発統治者の特性§!</p>
@@ -35643,7 +35818,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>精神主義<br>
-狂信的な精神主義<br></p>
+狂信的な精神主義<br>
+絶対的精神主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -35676,9 +35852,9 @@ custom_tooltip_with_modifiers:<br>
 <p>評議会:<br>
 ・species_leader_exp_gain = 0.15<br>
 ・leaders_upkeep_mult(リーダー維持費) = -0.15<br>
-・country_official_cap_add(£official£ 役人上限数) = 1<br>
-・country_commander_cap_add(£commander£ 司令官上限数) = 1<br>
-・country_scientist_cap_add(£scientist£ 科学者上限数) = 1<br>
+・country_official_cap_add(£official£ 役人上限数) = 1<br>
+・country_commander_cap_add(£commander£ 司令官上限数) = 1<br>
+・country_scientist_cap_add(£scientist£ 科学者上限数) = 1<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §G啓発統治者の特性§!</p>
@@ -35734,9 +35910,9 @@ custom_tooltip_with_modifiers:<br>
 <p>評議会:<br>
 ・species_leader_exp_gain = 0.25<br>
 ・leaders_upkeep_mult(リーダー維持費) = -0.25<br>
-・country_official_cap_add(£official£ 役人上限数) = 1<br>
-・country_commander_cap_add(£commander£ 司令官上限数) = 1<br>
-・country_scientist_cap_add(£scientist£ 科学者上限数) = 1<br>
+・country_official_cap_add(£official£ 役人上限数) = 1<br>
+・country_commander_cap_add(£commander£ 司令官上限数) = 1<br>
+・country_scientist_cap_add(£scientist£ 科学者上限数) = 1<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §G啓発統治者の特性§!</p>
@@ -35818,7 +35994,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>精神主義<br>
-狂信的な精神主義<br></p>
+狂信的な精神主義<br>
+絶対的精神主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -35988,7 +36165,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>権威主義<br>
-狂信的な権威主義<br></p>
+狂信的な権威主義<br>
+絶対的権威主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -36130,8 +36308,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
 ・planet_stability_add(安定度) = 3<br>
-・pop_cat_ruler_happiness(精鋭の幸福度) = 0.05<br>
-・pop_cat_ruler_bonus_workforce_mult(精鋭の職業効率) = 0.1<br>
+・pop_cat_ruler_happiness([pop_cat_ruler.GetIcon][pop_cat_ruler.GetName]の幸福度) = 0.05<br>
+・pop_cat_ruler_bonus_workforce_mult([pop_cat_ruler.GetIcon][pop_cat_ruler.GetNamePlural]の職業効率) = 0.1<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §G啓発統治者の特性§!</p>
@@ -36157,7 +36335,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>権威主義<br>
-狂信的な権威主義<br></p>
+狂信的な権威主義<br>
+絶対的権威主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -36189,8 +36368,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
 ・planet_stability_add(安定度) = 5<br>
-・pop_cat_ruler_happiness(精鋭の幸福度) = 0.1<br>
-・pop_cat_ruler_bonus_workforce_mult(精鋭の職業効率) = 0.2<br>
+・pop_cat_ruler_happiness([pop_cat_ruler.GetIcon][pop_cat_ruler.GetName]の幸福度) = 0.1<br>
+・pop_cat_ruler_bonus_workforce_mult([pop_cat_ruler.GetIcon][pop_cat_ruler.GetNamePlural]の職業効率) = 0.2<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §G啓発統治者の特性§!</p>
@@ -36245,8 +36424,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
 ・planet_stability_add(安定度) = 8<br>
-・pop_cat_ruler_happiness(精鋭の幸福度) = 0.2<br>
-・pop_cat_ruler_bonus_workforce_mult(精鋭の職業効率) = 0.3<br>
+・pop_cat_ruler_happiness([pop_cat_ruler.GetIcon][pop_cat_ruler.GetName]の幸福度) = 0.2<br>
+・pop_cat_ruler_bonus_workforce_mult([pop_cat_ruler.GetIcon][pop_cat_ruler.GetNamePlural]の職業効率) = 0.3<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §G啓発統治者の特性§!</p>
@@ -36334,7 +36513,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>受容主義<br>
-狂信的な受容主義<br></p>
+狂信的な受容主義<br>
+絶対的受容主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -36516,7 +36696,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>受容主義<br>
-狂信的な受容主義<br></p>
+狂信的な受容主義<br>
+絶対的受容主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -36684,7 +36865,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>平和主義<br>
-狂信的な平和主義<br></p>
+狂信的な平和主義<br>
+絶対的平和主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -36853,7 +37035,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>平和主義<br>
-狂信的な平和主義<br></p>
+狂信的な平和主義<br>
+絶対的平和主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -36997,8 +37180,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
 ・planet_jobs_minerals_produces_mult(£job£ 職業からの£minerals£ 鉱物) = 0.1<br>
-・planet_jobs_alloys_produces_mult(£job£ 職業からの£alloys£ 合金) = 0.05<br>
-・planet_jobs_consumer_goods_produces_mult(£job£ 職業からの£consumer_goods£ 消費財) = 0.05<br>
+・planet_jobs_alloys_produces_mult(£job£ 職業による £alloys£ 合金) = 0.05<br>
+・planet_jobs_consumer_goods_produces_mult(£job£ 職業による £consumer_goods£ 消費財) = 0.05<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §G啓発統治者の特性§!</p>
@@ -37024,7 +37207,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>物質主義<br>
-狂信的な物質主義<br></p>
+狂信的な物質主義<br>
+絶対的物質主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -37056,8 +37240,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
 ・planet_jobs_minerals_produces_mult(£job£ 職業からの£minerals£ 鉱物) = 0.15<br>
-・planet_jobs_alloys_produces_mult(£job£ 職業からの£alloys£ 合金) = 0.1<br>
-・planet_jobs_consumer_goods_produces_mult(£job£ 職業からの£consumer_goods£ 消費財) = 0.1<br>
+・planet_jobs_alloys_produces_mult(£job£ 職業による £alloys£ 合金) = 0.1<br>
+・planet_jobs_consumer_goods_produces_mult(£job£ 職業による £consumer_goods£ 消費財) = 0.1<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §G啓発統治者の特性§!</p>
@@ -37112,8 +37296,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
 ・planet_jobs_minerals_produces_mult(£job£ 職業からの£minerals£ 鉱物) = 0.3<br>
-・planet_jobs_alloys_produces_mult(£job£ 職業からの£alloys£ 合金) = 0.15<br>
-・planet_jobs_consumer_goods_produces_mult(£job£ 職業からの£consumer_goods£ 消費財) = 0.15<br>
+・planet_jobs_alloys_produces_mult(£job£ 職業による £alloys£ 合金) = 0.15<br>
+・planet_jobs_consumer_goods_produces_mult(£job£ 職業による £consumer_goods£ 消費財) = 0.15<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §G啓発統治者の特性§!</p>
@@ -37194,7 +37378,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>物質主義<br>
-狂信的な物質主義<br></p>
+狂信的な物質主義<br>
+絶対的物質主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -37362,7 +37547,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>排他主義<br>
-狂信的な排他主義<br></p>
+狂信的な排他主義<br>
+絶対的排他主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -37531,7 +37717,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>排他主義<br>
-狂信的な排他主義<br></p>
+狂信的な排他主義<br>
+絶対的排他主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -37697,7 +37884,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>排他主義<br>
-狂信的な排他主義<br></p>
+狂信的な排他主義<br>
+絶対的排他主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -37759,7 +37947,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>軍国主義<br>
-狂信的な軍国主義<br></p>
+狂信的な軍国主義<br>
+絶対的軍国主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -37797,7 +37986,7 @@ custom_tooltip_with_modifiers:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
-・planet_jobs_worker_produces_mult([GetWorker]POPの資源産出) = -0.1<br>
+・planet_jobs_worker_produces_mult([pop_cat_worker.GetIcon][pop_cat_worker.GetNamePlural]POPの資源産出) = -0.1<br>
 ・planet_researchers_upkeep_mult([GetResearcherPluralWithIcon]の維持費) = 0.2<br>
 <br></p>
 </div></div></td>
@@ -37822,7 +38011,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>精神主義<br>
-狂信的な精神主義<br></p>
+狂信的な精神主義<br>
+絶対的精神主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -37886,7 +38076,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>権威主義<br>
-狂信的な権威主義<br></p>
+狂信的な権威主義<br>
+絶対的権威主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -37949,7 +38140,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>受容主義<br>
-狂信的な受容主義<br></p>
+狂信的な受容主義<br>
+絶対的受容主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -38012,7 +38204,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>平和主義<br>
-狂信的な平和主義<br></p>
+狂信的な平和主義<br>
+絶対的平和主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -38075,7 +38268,8 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>物質主義<br>
-狂信的な物質主義<br></p>
+狂信的な物質主義<br>
+絶対的物質主義者<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
@@ -38226,9 +38420,9 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
 ・country_leader_pool_size(クラスあたりの雇用できるリーダー) = 1<br>
-・country_official_cap_add(£official£ 役人上限数) = 1<br>
-・country_commander_cap_add(£commander£ 司令官上限数) = 1<br>
-・country_scientist_cap_add(£scientist£ 科学者上限数) = 1<br>
+・country_official_cap_add(£official£ 役人上限数) = 1<br>
+・country_commander_cap_add(£commander£ 司令官上限数) = 1<br>
+・country_scientist_cap_add(£scientist£ 科学者上限数) = 1<br>
 ・leaders_upkeep_mult(リーダー維持費) = -0.25<br>
 ・leaders_cost_mult(リーダーコスト) = 0.10<br>
 ・species_leader_exp_gain = -0.10<br>
@@ -39673,11 +39867,11 @@ custom_tooltip_with_modifiers:<br>
 ・leader_lifespan_add(リーダーの寿命) = -10<br>
 <br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_storm_devastation_mult(宇宙嵐による惑星の荒廃度軽減) = -0.3<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_storm_devastation_mult(宇宙嵐による惑星の荒廃度軽減) = -0.15<br>
 <br>
 艦隊(条件あり):<br>
@@ -39762,13 +39956,13 @@ custom_tooltip_with_modifiers:<br>
 ・leader_lifespan_add(リーダーの寿命) = -10<br>
 <br>
 惑星(条件あり):<br>
-・条件：{"is_councilor": "no", "is_ruler": "no", "is_leader_in_storm": "yes"}<br>
+・条件：{"is_councilor": "no", "leader_can_govern": "yes", "is_leader_in_storm": "yes"}<br>
 ・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.07<br>
 ・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.07<br>
 ・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 0.07<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_councilor": "no", "is_ruler": "no", "is_leader_in_storm": "yes"}<br>
+・条件：{"is_councilor": "no", "leader_can_govern": "yes", "is_leader_in_storm": "yes"}<br>
 ・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.035<br>
 ・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.035<br>
 ・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 00.035<br>
@@ -39839,20 +40033,20 @@ custom_tooltip_with_modifiers:<br>
 ・leader_lifespan_add(リーダーの寿命) = -10<br>
 <br>
 惑星(条件あり):<br>
-・条件：{"is_councilor": "no", "is_ruler": "no", "is_leader_in_storm": "no"}<br>
+・条件：{"is_councilor": "no", "leader_can_govern": "yes", "is_leader_in_storm": "no"}<br>
 ・pop_entertainer_bonus_workforce_mult([entertainer.GetNamePlural]の職業効率) = 0.1<br>
 ・pop_maintenance_drone_bonus_workforce_mult([maintenance_drone.GetNamePlural]の職業効率) = 0.1<br>
 <br>
-・条件：{"is_councilor": "no", "is_ruler": "no", "is_leader_in_storm": "yes"}<br>
+・条件：{"is_councilor": "no", "leader_can_govern": "yes", "is_leader_in_storm": "yes"}<br>
 ・pop_entertainer_bonus_workforce_mult([entertainer.GetNamePlural]の職業効率) = 0.2<br>
 ・pop_maintenance_drone_bonus_workforce_mult([maintenance_drone.GetNamePlural]の職業効率) = 0.2<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_councilor": "no", "is_ruler": "no", "is_leader_in_storm": "no"}<br>
+・条件：{"is_councilor": "no", "leader_can_govern": "yes", "is_leader_in_storm": "no"}<br>
 ・pop_entertainer_bonus_workforce_mult([entertainer.GetNamePlural]の職業効率) = 0.05<br>
 ・pop_maintenance_drone_bonus_workforce_mult([maintenance_drone.GetNamePlural]の職業効率) = 0.05<br>
 <br>
-・条件：{"is_councilor": "no", "is_ruler": "no", "is_leader_in_storm": "yes"}<br>
+・条件：{"is_councilor": "no", "leader_can_govern": "yes", "is_leader_in_storm": "yes"}<br>
 ・pop_entertainer_bonus_workforce_mult([entertainer.GetNamePlural]の職業効率) = 0.1<br>
 ・pop_maintenance_drone_bonus_workforce_mult([maintenance_drone.GetNamePlural]の職業効率) = 0.1<br>
 <br>
@@ -39921,10 +40115,18 @@ custom_tooltip_with_modifiers:<br>
 ・leaders_upkeep_mult(リーダー維持費) = -0.10<br>
 ・species_leader_exp_gain = 0.1<br>
 <br>
+リーダーアサイン時(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・ship_cultural_envoy_consumer_goods_upkeep_mult(£consumer_goods£ 維持費：[GetCulturalEnvoyNamePlural]) = -0.05<br>
+<br>
 評議会(条件あり):<br>
 ・条件：{"is_ruler": "yes"}<br>
-・spiritualist_attraction(精神主義への魅力) = 0.25<br>
+・pop_ethic_spiritualist_attraction_mult(精神主義志向への魅力) = 0.25<br>
 ・empire_size_districts_mult(区域からの帝国規模) = -0.05<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_force_of_will_dlc": "yes", "is_ruler": "no", "leader_class": "official"}<br>
+・advocate_ideological_strength_mult(布教者によるイデオロギー強度) = 0.05<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -40036,43 +40238,55 @@ custom_tooltip_with_modifiers:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>リーダーアサイン時(条件あり):<br>
-・条件：{"is_ruler": "no", "leader_class": "scientist"}<br>
+・条件：{"is_ruler": "no", "leader_class": "scientist", "NOT": {"has_trait": "leader_trait_cyborg"}}<br>
 ・ship_anomaly_generation_chance_mult(アノマリー発見率) = 0.15<br>
 <br>
 本人(条件あり):<br>
-・条件：{"is_ruler": "no", "leader_class": "commander"}<br>
+・条件：{"is_ruler": "no", "leader_class": "commander", "NOT": {"has_trait": "leader_trait_cyborg"}}<br>
 ・planet_combat_width_add(惑星の戦闘正面幅) = 1<br>
 <br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes", "NOT": {"has_trait": "leader_trait_cyborg"}}<br>
 ・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.05<br>
 ・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.05<br>
 ・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 0.05<br>
 <br>
+・条件：{"leader_can_govern": "yes", "has_trait": "leader_trait_cyborg"}<br>
+・planet_jobs_unity_produces_mult(£job£ 職業からの£unity£ 統合力) = 0.10<br>
+<br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes", "NOT": {"has_trait": "leader_trait_cyborg"}}<br>
 ・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.025<br>
 ・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.025<br>
 ・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 0.025<br>
 <br>
+・条件：{"leader_can_govern": "yes", "has_trait": "leader_trait_cyborg"}<br>
+・planet_jobs_unity_produces_mult(£job£ 職業からの£unity£ 統合力) = 0.05<br>
+<br>
 艦隊(条件あり):<br>
-・条件：{"is_ruler": "no", "leader_class": "commander"}<br>
+・条件：{"is_ruler": "no", "leader_class": "commander", "NOT": {"has_trait": "leader_trait_cyborg"}}<br>
 ・ship_weapon_damage(艦船武器ダメージ) = 0.05<br>
 ・ship_weapon_range_mult(艦船武器射程) = 0.10<br>
 ・ship_orbital_bombardment_mult(軌道爆撃ダメージ) = 0.15<br>
 <br>
 銀河共同体(条件あり):<br>
-・条件：{"is_ruler": "no", "leader_class": "official"}<br>
+・条件：{"is_ruler": "no", "leader_class": "official", "NOT": {"has_trait": "leader_trait_cyborg"}}<br>
 ・diplo_weight_technology_mult(技術力から発生する外交発言力) = 0.05<br>
 <br>
 連邦(条件あり):<br>
-・条件：{"is_ruler": "no", "leader_class": "official"}<br>
+・条件：{"is_ruler": "no", "leader_class": "official", "NOT": {"has_trait": "leader_trait_cyborg"}}<br>
 ・federation_experience_add(毎月の連邦経験値) = 0.5<br>
 <br>
 評議会(条件あり):<br>
-・条件：{"is_ruler": "yes"}<br>
+・条件：{"is_ruler": "yes", "NOT": {"has_trait": "leader_trait_cyborg"}}<br>
 ・planet_structures_upkeep_mult(インフラ維持費) = -0.10<br>
 ・empire_size_districts_mult(区域からの帝国規模) = -0.05<br>
+<br>
+・条件：{"is_ruler": "yes", "has_trait": "leader_trait_cyborg"}<br>
+・council_agenda_progress_speed(評議会の方針の進行速度) = 0.05<br>
+<br>
+・条件：{"is_ruler": "no", "has_trait": "leader_trait_cyborg"}<br>
+・pop_ethic_spiritualist_attraction_mult(精神主義志向への魅力) = 0.05<br>
 <br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -40098,8 +40312,7 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>超能力者<br>
-[GetChosenName]<br>
-サイボーグ<br></p>
+[GetChosenName]<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>no</p>
@@ -40729,7 +40942,7 @@ custom_tooltip_with_modifiers:<br>
 <p>リーダーアサイン時:<br>
 ・ship_capture_chance_add(動物捕獲の確率) = 0.25<br>
 ・gravity_snare_cooldown_mult(重力罠クールダウン) = -0.25<br>
-・on_fauna_capture_scientist_exp_gain(宇宙動物捕獲で£scientist£ 科学者 獲得経験値) = @gravity_snare_experience_reward<br>
+・on_fauna_capture_scientist_exp_gain(宇宙動物捕獲で£scientist£ 科学者 獲得経験値) = @gravity_snare_experience_reward<br>
 ・ship_speed_mult(亜光速移動速度) = 0.1<br>
 <br></p>
 </div></div></td>
@@ -42175,11 +42388,11 @@ custom_tooltip_with_modifiers:<br>
 ・leader_lifespan_add(リーダーの寿命) = 20<br>
 <br>
 惑星:<br>
-・planet_pops_psionic_unity_produces_add(超能力POPからの£unity£ 統合力) = 0.5<br>
+・planet_pops_psionic_unity_produces_add(£unity£ ：100あたりの産出：£pop£ 超能力POP) = 0.5<br>
 ・psionic_pop_bonus_workforce_mult(超能力POPの職業効率：) = 0.1<br>
 <br>
 セクター:<br>
-・planet_pops_psionic_unity_produces_add(超能力POPからの£unity£ 統合力) = 0.25<br>
+・planet_pops_psionic_unity_produces_add(£unity£ ：100あたりの産出：£pop£ 超能力POP) = 0.25<br>
 ・psionic_pop_bonus_workforce_mult(超能力POPの職業効率：) = 0.05<br>
 <br>
 リーダーアサイン時(条件あり):<br>
@@ -42257,36 +42470,36 @@ custom_tooltip_with_modifiers:<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
 惑星(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_jobs_upkeep_mult(£job£ 職業の維持費) = -0.10<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
-・条件：{"is_ruler": "no", "trait_is_gestalt_check": "no", "exists": "owner", "owner": {"NOT": {"has_valid_civic": "civic_dystopian_society"}}}<br>
+・条件：{"leader_can_govern": "yes", "trait_is_gestalt_check": "no", "exists": "owner", "owner": {"NOT": {"has_valid_civic": "civic_dystopian_society"}}}<br>
 ・job_telepath_add([telepath.GetName]の職業枠) = 20<br>
 ・mult = trigger:has_total_skill<br>
 <br>
-・条件：{"is_ruler": "no", "trait_is_gestalt_check": "no", "exists": "owner", "owner": {"has_valid_civic": "civic_dystopian_society"}}<br>
+・条件：{"leader_can_govern": "yes", "trait_is_gestalt_check": "no", "exists": "owner", "owner": {"has_valid_civic": "civic_dystopian_society"}}<br>
 ・job_dystopian_telepath_add([telepath.GetName]の職業枠) = 20<br>
 ・mult = trigger:has_total_skill<br>
 <br>
-・条件：{"is_ruler": "no", "trait_is_gestalt_check": "yes"}<br>
+・条件：{"leader_can_govern": "yes", "trait_is_gestalt_check": "yes"}<br>
 ・job_telepath_drone_add(テレパスドローンの職業枠) = 20<br>
 ・mult = trigger:has_total_skill<br>
 <br>
 セクター(条件あり):<br>
-・条件：{"is_ruler": "no"}<br>
+・条件：{"leader_can_govern": "yes"}<br>
 ・planet_jobs_upkeep_mult(£job£ 職業の維持費) = -0.05<br>
 ・mult = value:transcended_psionic_multiplier<br>
 <br>
-・条件：{"is_ruler": "no", "trait_is_gestalt_check": "no", "exists": "owner", "owner": {"NOT": {"has_valid_civic": "civic_dystopian_society"}}}<br>
+・条件：{"leader_can_govern": "yes", "trait_is_gestalt_check": "no", "exists": "owner", "owner": {"NOT": {"has_valid_civic": "civic_dystopian_society"}}}<br>
 ・job_telepath_add([telepath.GetName]の職業枠) = 10<br>
 ・mult = trigger:has_total_skill<br>
 <br>
-・条件：{"is_ruler": "no", "trait_is_gestalt_check": "no", "exists": "owner", "owner": {"has_valid_civic": "civic_dystopian_society"}}<br>
+・条件：{"leader_can_govern": "yes", "trait_is_gestalt_check": "no", "exists": "owner", "owner": {"has_valid_civic": "civic_dystopian_society"}}<br>
 ・job_dystopian_telepath_add([telepath.GetName]の職業枠) = 10<br>
 ・mult = trigger:has_total_skill<br>
 <br>
-・条件：{"is_ruler": "no", "trait_is_gestalt_check": "yes"}<br>
+・条件：{"leader_can_govern": "yes", "trait_is_gestalt_check": "yes"}<br>
 ・job_telepath_drone_add(テレパスドローンの職業枠) = 10<br>
 ・mult = trigger:has_total_skill<br>
 <br>
@@ -42440,8 +42653,8 @@ custom_tooltip_with_modifiers:<br>
 評議会(条件あり):<br>
 ・custom_tooltip = leader_trait_disciple_of_the_cradle_envoys_zro(    - パトロンに割り当てた使節が、 毎月§G0.5§!£zro£ §Yズィロ§!を生成するようになる)<br>
 ・show_only_custom_tooltip = no()<br>
-・envoy_harm_relations_mult(使節による関係悪化活動) = 0.25<br>
-・envoy_improve_relations_mult(使節による関係改善活動) = 0.25<br>
+・envoy_harm_relations_mult(関係悪化活動の効果) = 0.25<br>
+・envoy_improve_relations_mult(関係改善活動の効果) = 0.25<br>
 ・country_trust_cap_add(最大信用値) = 25<br>
 <br></p>
 </div></div></td>
@@ -43420,7 +43633,7 @@ custom_tooltip:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>評議会:<br>
-・official_initial_skill(£official£ 役人の開始スキルレベル) = 1<br>
+・official_initial_skill(£official£ 役人の開始スキルレベル) = 1<br>
 ・councilor_exp_gain = 0.15<br>
 <br>
 本人(条件あり):<br>
@@ -43428,10 +43641,10 @@ custom_tooltip:<br>
 <br>
 評議会(条件あり):<br>
 ・条件：{"NOT": {"exists": "owner"}}<br>
-・pop_cat_ruler_bonus_workforce_mult(精鋭の職業効率) = 0.03<br>
+・pop_cat_ruler_bonus_workforce_mult([pop_cat_ruler.GetIcon][pop_cat_ruler.GetNamePlural]の職業効率) = 0.03<br>
 <br>
 ・条件：{"exists": "owner", "is_ruler": "no"}<br>
-・pop_cat_ruler_bonus_workforce_mult(精鋭の職業効率) = 0.03<br>
+・pop_cat_ruler_bonus_workforce_mult([pop_cat_ruler.GetIcon][pop_cat_ruler.GetNamePlural]の職業効率) = 0.03<br>
 ・mult = value:nomadic_sage_ruler_skill_mult<br>
 <br></p>
 </div></div></td>
@@ -43789,8 +44002,8 @@ custom_tooltip:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>惑星(条件あり):<br>
 ・条件：{"colony.ship?": {"has_ship_flag": "nomadic_princess_ship"}}<br>
-・show_if_not_potential = yes()<br>
-・not_potential_override_text_key = nomadic_princess_not_aboard_ship(§R\n    この効果は、 §HUNSトリリウム§!を管理しているあいだ適用される§!\n\n)<br>
+・show_if_trigger_false = yes()<br>
+・trigger_false_key_override = nomadic_princess_not_aboard_ship(§R\n    この効果は、 §HUNSトリリウム§!を管理しているあいだ適用される§!\n\n)<br>
 ・planet_jobs_produces_mult(£job£ 職業からの資源) = 0.05<br>
 ・planet_building_build_speed_mult(インフラの建造速度) = 0.2<br>
 ・custom_tooltip = leader_trait_nomadic_princess_effect(    - £job£ 職業からの資源：§G+5%§!\n    - 植民地インフラの建造速度：§G+20%§!)<br>
@@ -44059,6 +44272,2257 @@ custom_tooltip_with_modifiers:<br>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_spiritual_prodigy</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>霊的天才</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>destiny</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>本人:<br>
+・leader_lifespan_mult(リーダーの寿命) = 0.33<br>
+<br>
+惑星:<br>
+・planet_jobs_unity_produces_mult(£job£ 職業からの£unity£ 統合力) = 0.33<br>
+・pop_citizen_happiness([GetCitizenOrCrew]POP幸福度) = 0.33<br>
+<br>
+セクター:<br>
+・planet_jobs_unity_produces_mult(£job£ 職業からの£unity£ 統合力) = 0.33<br>
+・pop_citizen_happiness([GetCitizenOrCrew]POP幸福度) = 0.33<br>
+<br>
+評議会(条件あり):<br>
+・council_agenda_progress_speed(評議会の方針の進行速度) = 0.33<br>
+・councilor_skill_add(効果的な評議員スキル) = 3<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_golden_generation</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>黄金世代</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>本人(条件あり):<br>
+・leader_skill_add(効果的なリーダーのスキルレベル) = 3<br>
+<br>
+・条件：{"owner?": {"has_modifier": "golden_generation_reputation_damage"}}<br>
+・leaders_upkeep_mult(リーダー維持費) = @reputation_damage_upkeep<br>
+・species_leader_exp_gain = @reputation_damage_exp_gain<br>
+<br>
+・条件：{"owner?": {"has_modifier": "golden_indulgence_modifier"}}<br>
+・species_leader_exp_gain = @golden_indulgence_exp_gain<br>
+・leaders_upkeep_mult(リーダー維持費) = @golden_indulgence_upkeep<br>
+<br>
+・条件：{"owner?": {"has_modifier": "dissatisfied_elite_modifier"}}<br>
+・species_leader_exp_gain = @dissatisfied_elite_exp_gain<br>
+<br>
+・条件：{"owner?": {"OR": {"has_country_flag": "has_golden_memories_no_ideology"}}}<br>
+・species_leader_exp_gain = @golden_memories_leader_gain<br>
+・custom_tooltip = golden_memories_leader_gain_tt(    - (§H黄金の追憶§!) リーダーの獲得経験値：§G+@golden_memories_leader_gain|0%§!)<br>
+<br>
+custom_tooltip_with_modifiers:<br>
+リーダー雇用上限に含まれない。</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_elite_alumnus</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>エリートアカデミー出身者</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>本人(条件あり):<br>
+・leader_skill_add(効果的なリーダーのスキルレベル) = 1<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_dissident</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>反体制派</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>negative</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>惑星:<br>
+・planet_stability_add(安定度) = -10<br>
+<br>
+セクター:<br>
+・planet_stability_add(安定度) = -5<br>
+<br>
+評議会(条件あり):<br>
+・council_agenda_progress_speed(評議会の方針の進行速度) = -0.1<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_ideologue_pacifist</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>平和主義の政治思想家</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>惑星:<br>
+・pop_ethic_pacifist_attraction_mult(平和主義志向への魅力) = 0.5<br>
+<br>
+セクター:<br>
+・pop_ethic_pacifist_attraction_mult(平和主義志向への魅力) = 0.25<br>
+<br>
+評議会:<br>
+・pop_ethic_pacifist_attraction_mult(平和主義志向への魅力) = 0.1<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_same_ethic_as_ideology": "owner.ideology"}<br>
+・advocate_matching_ideological_strength_mult(一致する志向を持つ布教者によるイデオロギー強度) = @ideology_strength_advocate_ideologue_mult<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>狂信的な平和主義<br>
+絶対的平和主義者<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>{
+  "has_ethic": "ethic_pacifist",
+  "from?": {
+    "if": {
+      "limit": {
+        "exists": "ideology"
+      },
+      "ideology": {
+        "is_pacifist": "yes"
+      }
+    },
+    "else": {
+      "any_system_within_border": {
+        "exists": "ideology"
+      },
+      "is_pacifist": "yes"
+    }
+  }
+}</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_ideologue_militarist</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>軍国主義の政治思想家</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>惑星:<br>
+・pop_ethic_militarist_attraction_mult(軍国主義志向への魅力) = 0.5<br>
+<br>
+セクター:<br>
+・pop_ethic_militarist_attraction_mult(軍国主義志向への魅力) = 0.25<br>
+<br>
+評議会:<br>
+・pop_ethic_militarist_attraction_mult(軍国主義志向への魅力) = 0.1<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_same_ethic_as_ideology": "owner.ideology"}<br>
+・advocate_matching_ideological_strength_mult(一致する志向を持つ布教者によるイデオロギー強度) = @ideology_strength_advocate_ideologue_mult<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>狂信的な軍国主義<br>
+絶対的軍国主義者<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>{
+  "has_ethic": "ethic_militarist",
+  "from?": {
+    "if": {
+      "limit": {
+        "exists": "ideology"
+      },
+      "ideology": {
+        "is_militarist": "yes"
+      }
+    },
+    "else": {
+      "any_system_within_border": {
+        "exists": "ideology"
+      },
+      "is_militarist": "yes"
+    }
+  }
+}</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_ideologue_spiritualist</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>精神主義の政治思想家</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>惑星:<br>
+・pop_ethic_spiritualist_attraction_mult(精神主義志向への魅力) = 0.5<br>
+<br>
+セクター:<br>
+・pop_ethic_spiritualist_attraction_mult(精神主義志向への魅力) = 0.25<br>
+<br>
+評議会:<br>
+・pop_ethic_spiritualist_attraction_mult(精神主義志向への魅力) = 0.1<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_same_ethic_as_ideology": "owner.ideology"}<br>
+・advocate_matching_ideological_strength_mult(一致する志向を持つ布教者によるイデオロギー強度) = @ideology_strength_advocate_ideologue_mult<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>狂信的な精神主義<br>
+絶対的精神主義者<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>{
+  "has_ethic": "ethic_spiritualist",
+  "from?": {
+    "if": {
+      "limit": {
+        "exists": "ideology"
+      },
+      "ideology": {
+        "is_spiritualist": "yes"
+      }
+    },
+    "else": {
+      "any_system_within_border": {
+        "exists": "ideology"
+      },
+      "is_spiritualist": "yes"
+    }
+  }
+}</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_ideologue_materialist</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>物質主義の政治思想家</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>惑星:<br>
+・pop_ethic_materialist_attraction_mult(物質主義志向への魅力) = 0.5<br>
+<br>
+セクター:<br>
+・pop_ethic_materialist_attraction_mult(物質主義志向への魅力) = 0.25<br>
+<br>
+評議会:<br>
+・pop_ethic_materialist_attraction_mult(物質主義志向への魅力) = 0.1<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_same_ethic_as_ideology": "owner.ideology"}<br>
+・advocate_matching_ideological_strength_mult(一致する志向を持つ布教者によるイデオロギー強度) = @ideology_strength_advocate_ideologue_mult<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>狂信的な物質主義<br>
+絶対的物質主義者<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>{
+  "has_ethic": "ethic_materialist",
+  "from?": {
+    "if": {
+      "limit": {
+        "exists": "ideology"
+      },
+      "ideology": {
+        "is_materialist": "yes"
+      }
+    },
+    "else": {
+      "any_system_within_border": {
+        "exists": "ideology"
+      },
+      "is_materialist": "yes"
+    }
+  }
+}</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_ideologue_egalitarian</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>平等主義の政治思想家</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>惑星:<br>
+・pop_ethic_egalitarian_attraction_mult(平等主義志向への魅力) = 0.5<br>
+<br>
+セクター:<br>
+・pop_ethic_egalitarian_attraction_mult(平等主義志向への魅力) = 0.25<br>
+<br>
+評議会:<br>
+・pop_ethic_egalitarian_attraction_mult(平等主義志向への魅力) = 0.1<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_same_ethic_as_ideology": "owner.ideology"}<br>
+・advocate_matching_ideological_strength_mult(一致する志向を持つ布教者によるイデオロギー強度) = @ideology_strength_advocate_ideologue_mult<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>狂信的な平等主義<br>
+絶対的平等主義者<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>{
+  "has_ethic": "ethic_egalitarian",
+  "from?": {
+    "if": {
+      "limit": {
+        "exists": "ideology"
+      },
+      "ideology": {
+        "is_egalitarian": "yes"
+      }
+    },
+    "else": {
+      "any_system_within_border": {
+        "exists": "ideology"
+      },
+      "is_egalitarian": "yes"
+    }
+  }
+}</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_ideologue_authoritarian</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>権威主義の政治思想家</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>惑星:<br>
+・pop_ethic_authoritarian_attraction_mult(権威主義志向への魅力) = 0.5<br>
+<br>
+セクター:<br>
+・pop_ethic_authoritarian_attraction_mult(権威主義志向への魅力) = 0.25<br>
+<br>
+評議会:<br>
+・pop_ethic_authoritarian_attraction_mult(権威主義志向への魅力) = 0.1<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_same_ethic_as_ideology": "owner.ideology"}<br>
+・advocate_matching_ideological_strength_mult(一致する志向を持つ布教者によるイデオロギー強度) = @ideology_strength_advocate_ideologue_mult<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>狂信的な権威主義<br>
+絶対的権威主義者<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>{
+  "has_ethic": "ethic_authoritarian",
+  "from?": {
+    "if": {
+      "limit": {
+        "exists": "ideology"
+      },
+      "ideology": {
+        "is_authoritarian": "yes"
+      }
+    },
+    "else": {
+      "any_system_within_border": {
+        "exists": "ideology"
+      },
+      "is_authoritarian": "yes"
+    }
+  }
+}</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_ideologue_xenophile</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>受容主義の政治思想家</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>惑星:<br>
+・pop_ethic_xenophile_attraction_mult(受容主義志向への魅力) = 0.5<br>
+<br>
+セクター:<br>
+・pop_ethic_xenophile_attraction_mult(受容主義志向への魅力) = 0.25<br>
+<br>
+評議会:<br>
+・pop_ethic_xenophile_attraction_mult(受容主義志向への魅力) = 0.1<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_same_ethic_as_ideology": "owner.ideology"}<br>
+・advocate_matching_ideological_strength_mult(一致する志向を持つ布教者によるイデオロギー強度) = @ideology_strength_advocate_ideologue_mult<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>狂信的な受容主義<br>
+絶対的受容主義者<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>{
+  "has_ethic": "ethic_xenophile",
+  "from?": {
+    "if": {
+      "limit": {
+        "exists": "ideology"
+      },
+      "ideology": {
+        "is_xenophile": "yes"
+      }
+    },
+    "else": {
+      "any_system_within_border": {
+        "exists": "ideology"
+      },
+      "is_xenophile": "yes"
+    }
+  }
+}</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_ideologue_xenophobe</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>排他主義の政治思想家</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>惑星:<br>
+・pop_ethic_xenophobe_attraction_mult(排他主義志向への魅力) = 0.5<br>
+<br>
+セクター:<br>
+・pop_ethic_xenophobe_attraction_mult(排他主義志向への魅力) = 0.25<br>
+<br>
+評議会:<br>
+・pop_ethic_xenophobe_attraction_mult(排他主義志向への魅力) = 0.1<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"has_same_ethic_as_ideology": "owner.ideology"}<br>
+・advocate_matching_ideological_strength_mult(一致する志向を持つ布教者によるイデオロギー強度) = @ideology_strength_advocate_ideologue_mult<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>狂信的な排他主義<br>
+絶対的排他主義者<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>{
+  "has_ethic": "ethic_xenophobe",
+  "from?": {
+    "if": {
+      "limit": {
+        "exists": "ideology"
+      },
+      "ideology": {
+        "is_xenophobe": "yes"
+      }
+    },
+    "else": {
+      "any_system_within_border": {
+        "exists": "ideology"
+      },
+      "is_xenophobe": "yes"
+    }
+  }
+}</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_spark_of_genius_other_classes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>天才のひらめき</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>評議会:<br>
+・all_technology_research_speed = 0.03<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>偏執狂的<br>
+leader_trait_paranoid_2<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_spycraft_commander</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>スパイ技術</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>評議会:<br>
+・spy_network_daily_value_mult(浸透速度) = 0.15<br>
+・operations_cost_mult(作戦コスト) = -0.05<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_shipwright_scientist</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>造船者</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>評議会:<br>
+・starbase_shipyard_build_speed_mult(造船速度) = 0.10<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>友好家<br>
+leader_trait_irenic_2<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_fleet_organizer_official</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>艦隊組織の名人</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>評議会:<br>
+・country_naval_cap_mult(宇宙軍許容量) = 0.05<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>神経質<br>
+leader_trait_nervous_2<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_defence_engineer_scientist</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>防衛技術者</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>評議会:<br>
+・shipclass_military_station_damage_mult(防衛プラットフォームダメージ) = 0.15<br>
+・shipclass_military_station_hull_mult(防衛プラットフォーム船体値) = 0.1<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>{
+  "trait_is_nomad_check": "no"
+}</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>trait_ruler_warlike_all_classes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>好戦的</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>評議会:<br>
+・ship_weapon_damage(艦船武器ダメージ) = 0.05<br>
+・army_damage_mult(地上軍ダメージ) = 0.05<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_golden_exclusivist</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>黄金の排他主義者</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>評議会(条件あり):<br>
+・条件：{"exists": "owner", "owner": {"count_owned_leader": {"count": "1", "limit": {"is_councilor": "yes", "has_trait": "leader_trait_golden_generation"}}}}<br>
+・council_agenda_progress_speed(評議会の方針の進行速度) = 0.3<br>
+・show_if_trigger_false = yes()<br>
+・trigger_false_key_override = golden_exclusivist_only_council(§Rこの特性が効果を発揮するには、 このリーダーが唯一の§H黄金世代§!評議員でなければならない。§!)<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_golden_cooperator</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>黄金の協力者</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>評議会(条件あり):<br>
+・条件：{"exists": "owner", "owner": {"count_owned_leader": {"limit": {"is_councilor": "yes", "has_trait": "leader_trait_golden_generation"}}}}<br>
+・council_agenda_progress_speed(評議会の方針の進行速度) = 0.05<br>
+・mult = owner.value:count_golden_generation_councilors|OFFSET|1|<br>
+・fix_key = per_golden_generation_councilor(自分以外の§H黄金世代§!評議員1人につき名前：VALUE)<br>
+・should_mult_desc = no()<br>
+・show_if_trigger_false = yes()<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_organ_transplant</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>臓器移植</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>本人:<br>
+・leader_lifespan_add(リーダーの寿命) = 30<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_abduction_protocol</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>拉致プロトコル</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>destiny</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>艦隊(条件あり):<br>
+・custom_tooltip = leader_trait_abduction_protocol_tt(    - §H略奪§!の爆撃方針を有効にする。 これにより、 £pops£ POPを拉致し、 我々の植民地へ再定住させる\n    - §H略奪§!爆撃により£unity£ 統合力が発生する)<br>
+・show_only_custom_tooltip = no()<br>
+・ship_orbital_bombardment_army_damage_mult(地上軍に対する軌道爆撃ダメージ) = 0.25<br>
+・ship_orbital_bombardment_planet_damage_mult(惑星に対する軌道爆撃ダメージ) = 0.25<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_harmonist</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>調和主義者</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>destiny</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>惑星(条件あり):<br>
+・条件：{"exists": "planet"}<br>
+・planet_stability_add(安定度) = 2<br>
+・mult = planet.value:additional_species_on_planet_capped|MAX|5|<br>
+<br>
+・条件：{"exists": "planet"}<br>
+・pop_bonus_workforce_mult(職業効率) = 0.02<br>
+・mult = planet.value:additional_species_on_planet_capped|MAX|5|<br>
+<br>
+・条件：{"exists": "planet"}<br>
+・colony_ideological_reach_mult(植民地のイデオロギー浸透力) = 0.10<br>
+・mult = planet.value:additional_species_on_planet_capped|MAX|5|<br>
+<br>
+セクター(条件あり):<br>
+・条件：{"exists": "planet"}<br>
+・planet_stability_add(安定度) = 1<br>
+・mult = planet.sector.value:additional_species_on_sector_capped|MAX|5|<br>
+<br>
+・条件：{"exists": "planet"}<br>
+・pop_bonus_workforce_mult(職業効率) = 0.01<br>
+・mult = planet.sector.value:additional_species_on_sector_capped|MAX|5|<br>
+<br>
+・条件：{"exists": "planet"}<br>
+・colony_ideological_reach_mult(植民地のイデオロギー浸透力) = 0.05<br>
+・mult = planet.sector.value:additional_species_on_sector_capped|MAX|5|<br>
+<br>
+custom_tooltip:<br>
+£planet£ §Y惑星総督§! §E効果§!：\n    §H植民地に住む種族が1つ増えるごとに：§!\n        - 安定度：§G+2§! (最大：§G+10§!)\n        - 職業効率：§G+2%§! (最大：§G+10%§!)\n        - 植民地のイデオロギー浸透力：§G+10%§! (最大：§G+50%§!)\n\n£sector£ §Yセクター総督§! §E効果§!：\n    §H各植民地に住む種族が1つ増えるごとに：§!\n        - 安定度：§G+1§! (最大：§G+5§!)\n        - 職業効率：§G+1%§! (最大：§G+5%§!)\n        - 植民地のイデオロギー浸透力：§G+5%§! (最大：§G+25%§!)</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_unitary_admin</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>集権行政官</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>destiny</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>惑星(条件あり):<br>
+・bureaucrat_jobs_bonus_workforce_mult(行政職の職業効率：) = 0.2<br>
+・planet_bureaucrats_upkeep_mult([GetBureaucratSwapPluralWithIcon]の維持費) = -0.2<br>
+<br>
+・条件：{"trait_is_gestalt_check": "no"}<br>
+・planet_crime_add([GetCrimeDeviancy]) = -5<br>
+<br>
+・条件：{"trait_is_gestalt_check": "yes"}<br>
+・planet_crime_no_happiness_add(逸脱性) = -5<br>
+<br>
+セクター(条件あり):<br>
+・bureaucrat_jobs_bonus_workforce_mult(行政職の職業効率：) = 0.1<br>
+・planet_bureaucrats_upkeep_mult([GetBureaucratSwapPluralWithIcon]の維持費) = -0.1<br>
+<br>
+・条件：{"trait_is_gestalt_check": "no"}<br>
+・planet_crime_add([GetCrimeDeviancy]) = -2.5<br>
+<br>
+・条件：{"trait_is_gestalt_check": "yes"}<br>
+・planet_crime_no_happiness_add(逸脱性) = -2.5<br>
+<br>
+custom_tooltip:<br>
+£planet£ §Y惑星総督§! §E効果§!：\n    - [Owner.GetBureaucratSwapPluralWithIcon]の職業効率：§G+20%§!\n    - [Owner.GetBureaucratSwapPluralWithIcon]の維持費：§G-20%§!\n    - 行政施設の建造コスト：§G-20%§!\n    - [Owner.GetCrimeDeviancy]：§G-5§!\n\n£sector£ §Yセクター総督§! §E効果§!：\n    - [Owner.GetBureaucratSwapPluralWithIcon]の職業効率：§G+10%§!\n    - [Owner.GetBureaucratSwapPluralWithIcon]の維持費：§G-10%§!\n    - 行政建造物の建造コスト：§G-10%§!\n    - [Owner.GetCrimeDeviancy]：§G-2.5§!</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_harkaloid_organ</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>ハーカロイド器官</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>destiny</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>本人:<br>
+・leader_lifespan_min(リーダーの最低寿命) = 600<br>
+<br>
+本人(条件あり):<br>
+・条件：{"owner?": {"is_at_war": "yes"}, "exists": "fleet"}<br>
+・species_leader_exp_gain = @harkaloid_at_war_exp_gain<br>
+<br>
+・条件：{"is_variable_set": "harkaloid_lifespan_bonus"}<br>
+・leader_lifespan_add(リーダーの寿命) = 1<br>
+・mult = value:harkaloid_organ_lifespan_bonus<br>
+<br>
+惑星(条件あり):<br>
+・条件：{"exists": "owner"}<br>
+・colony_ideological_reach_mult(植民地のイデオロギー浸透力) = @harkaloid_ideological_reach_per_war<br>
+・mult = owner.value:num_active_wars<br>
+<br>
+custom_tooltip:<br>
+§E§Yこの§!§Eリーダー§!が £military_ship£ §Y艦隊司令官§!を務める場合：§!\n    - 戦時中の獲得経験値：§G+50%§!\n    - リーダーの寿命：撃破した敵艦船1隻ごとに§G+10日§! (最大：§G+200年§!)\n    - §H600歳になるまで自然死しない§!\n\n£planet£ §Y惑星総督§! §E効果§!\n    - 進行中の戦争1件ごとの植民地のイデオロギー浸透力：§G+50%§!</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_citizen_advocate</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>市民布教者</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>destiny</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>惑星(条件あり):<br>
+・colony_ideological_reach_mult(植民地のイデオロギー浸透力) = 0.20<br>
+<br>
+セクター(条件あり):<br>
+・colony_ideological_reach_mult(植民地のイデオロギー浸透力) = 0.05<br>
+<br>
+custom_tooltip:<br>
+£planet£ §Y惑星総督§! §E効果§!：\n    - 植民地のイデオロギー浸透力：§G+20%§!\n    §H平等主義のイデオロギーを信奉するPOP：§!\n        - 職業効率：§G+10%§!\n        - POP維持費：§G-10%§!\n        - 平等主義志向への魅力：§G+10%§!\n\n£sector£ §Yセクター総督§! §E効果§!：\n    - 植民地のイデオロギー浸透力：§G+5%§!\n    §H平等主義のイデオロギーを信奉するPOP：§!\n        - 職業効率：§G+5%§!\n        - POP維持費：§G-5%§!\n        - 平等主義志向への魅力：§G+5%§!</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_the_last_word</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>最後の言葉</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>destiny</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>惑星:<br>
+・planet_pops_materialist_ideology_physics_research_produces_add(物質主義のイデオロギーを持つPOPからの £physics_research£ 物理学研究) = 0.1<br>
+・planet_pops_materialist_ideology_society_research_produces_add(物質主義のイデオロギーを持つPOPからの £society_research£ 社会学研究) = 0.1<br>
+・planet_pops_materialist_ideology_engineering_research_produces_add(物質主義のイデオロギーを持つPOPからの £engineering_research£ 工学研究) = 0.1<br>
+<br>
+セクター:<br>
+・planet_pops_materialist_ideology_physics_research_produces_add(物質主義のイデオロギーを持つPOPからの £physics_research£ 物理学研究) = 0.05<br>
+・planet_pops_materialist_ideology_society_research_produces_add(物質主義のイデオロギーを持つPOPからの £society_research£ 社会学研究) = 0.05<br>
+・planet_pops_materialist_ideology_engineering_research_produces_add(物質主義のイデオロギーを持つPOPからの £engineering_research£ 工学研究) = 0.05<br>
+<br>
+custom_tooltip:<br>
+£planet£ §Y惑星総督§! §E効果§!：\n    - £decision£ §Hディシジョン§!が使用可能に：['concept_decision_burden_of_proof']\n    - 精神主義のイデオロギーに対するイデオロギー浸透への抵抗力：§G+0.5§!\n    §H物質主義のイデオロギーを信奉するPOP：§!\n        - 100£pops£ POPが産出する£physics£ £society£ £engineering£ 研究：§G+0.1§!\n\n£sector£ §Yセクター総督§! §E効果§!：\n    - £decision£ §Hディシジョン§!が使用可能に：['concept_decision_burden_of_proof']\n    - 精神主義のイデオロギーに対するイデオロギー浸透への抵抗力：§G+0.25§!\n    §H物質主義のイデオロギーを信奉するPOP：§!\n        - 100£pops£ POPが産出する£physics£ £society£ £engineering£ 研究：§G+0.05§!</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_tranquil_steward</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>静寂な総長</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>destiny</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>惑星:<br>
+・pop_government_ethic_attraction(統治志向の魅力) = 0.1<br>
+<br>
+セクター:<br>
+・pop_government_ethic_attraction(統治志向の魅力) = 0.05<br>
+<br>
+惑星(条件あり):<br>
+・条件：{"OR": {"NOT": {"exists": "owner"}, "owner?": {"is_at_war": "no"}, "from?": {"is_scope_type": "country", "is_at_war": "no"}}}<br>
+・custom_tooltip = leader_trait_tranquil_steward_crime_planet(    - [Owner.GetCrimeDeviancy]：§G@leader_trait_tranquil_steward_crime_planet|0§!)<br>
+・show_only_custom_tooltip = no()<br>
+・planet_stability_add(安定度) = 4<br>
+・planet_jobs_unity_produces_mult(£job£ 職業からの£unity£ 統合力) = 0.1<br>
+・show_if_trigger_false = yes()<br>
+・trigger_true_key_override = leader_trait_tranquil_steward_modifier_condition(戦争中でない場合：)<br>
+・trigger_false_key_override = leader_trait_tranquil_steward_modifier_condition(戦争中でない場合：)<br>
+<br>
+・条件：{"OR": {"owner?": {"is_at_war": "no", "is_gestalt": "no"}, "from?": {"is_scope_type": "country", "is_at_war": "no", "is_gestalt": "no"}}}<br>
+・custom_tooltip = EMPTY_STRING()<br>
+・planet_crime_add([GetCrimeDeviancy]) = @leader_trait_tranquil_steward_crime_planet<br>
+<br>
+・条件：{"OR": {"owner?": {"is_at_war": "no", "is_gestalt": "yes"}, "from?": {"is_scope_type": "country", "is_at_war": "no", "is_gestalt": "yes"}}}<br>
+・custom_tooltip = EMPTY_STRING()<br>
+・planet_crime_no_happiness_add(逸脱性) = @leader_trait_tranquil_steward_crime_planet<br>
+<br>
+セクター(条件あり):<br>
+・条件：{"OR": {"NOT": {"exists": "owner"}, "owner?": {"is_at_war": "no"}, "from?": {"is_scope_type": "country", "is_at_war": "no"}}}<br>
+・custom_tooltip = leader_trait_tranquil_steward_crime_sector(    - [Owner.GetCrimeDeviancy]：§G@leader_trait_tranquil_steward_crime_sector|0§!)<br>
+・show_only_custom_tooltip = no()<br>
+・planet_stability_add(安定度) = 4<br>
+・planet_jobs_unity_produces_mult(£job£ 職業からの£unity£ 統合力) = 0.1<br>
+・show_if_trigger_false = yes()<br>
+・trigger_true_key_override = leader_trait_tranquil_steward_modifier_condition(戦争中でない場合：)<br>
+・trigger_false_key_override = leader_trait_tranquil_steward_modifier_condition(戦争中でない場合：)<br>
+<br>
+・条件：{"OR": {"owner?": {"is_at_war": "no", "is_gestalt": "no"}, "from?": {"is_scope_type": "country", "is_at_war": "no", "is_gestalt": "no"}}}<br>
+・custom_tooltip = EMPTY_STRING()<br>
+・planet_crime_add([GetCrimeDeviancy]) = @leader_trait_tranquil_steward_crime_sector<br>
+<br>
+・条件：{"OR": {"owner?": {"is_at_war": "no", "is_gestalt": "yes"}, "from?": {"is_scope_type": "country", "is_at_war": "no", "is_gestalt": "yes"}}}<br>
+・custom_tooltip = EMPTY_STRING()<br>
+・planet_crime_no_happiness_add(逸脱性) = @leader_trait_tranquil_steward_crime_sector<br>
+<br>
+評議会(条件あり):<br>
+・custom_tooltip = leader_trait_tranquil_steward_council_effect(    - 月間イデオロギー強度：§G+@leader_trait_tranquil_steward_strength|1§!)<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_awakener</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>覚醒者</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>destiny</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>本人(条件あり):<br>
+・custom_tooltip = leader_trait_awakener_decision_effect(- §Y植民地ディシジョン§!「§H覚醒§!」が使用可能になる)<br>
+<br>
+惑星(条件あり):<br>
+・条件：{"trait_is_gestalt_check": "no"}<br>
+・job_bureaucrat_add([bureaucrat.GetName]の職業枠) = 25<br>
+・mult = trigger:has_total_skill<br>
+<br>
+・条件：{"trait_is_gestalt_check": "yes"}<br>
+・job_coordinator_add([coordinator.GetName]の職業) = 25<br>
+・mult = trigger:has_total_skill<br>
+<br>
+・planet_bureaucrats_unity_produces_mult(£unity£ 産出： [GetBureaucratSwapPluralWithIcon]) = 0.1<br>
+・planet_bureaucrats_society_research_produces_add(£society_research£ ：100あたりの産出： [GetBureaucratSwapPluralWithIcon]) = 2<br>
+・planet_buildings_temples_cost_mult(聖堂コスト) = -0.25<br>
+<br>
+セクター(条件あり):<br>
+・条件：{"trait_is_gestalt_check": "no"}<br>
+・job_bureaucrat_add([bureaucrat.GetName]の職業枠) = 15<br>
+・mult = trigger:has_total_skill<br>
+<br>
+・条件：{"trait_is_gestalt_check": "yes"}<br>
+・job_coordinator_add([coordinator.GetName]の職業) = 15<br>
+・mult = trigger:has_total_skill<br>
+<br>
+・planet_bureaucrats_unity_produces_mult(£unity£ 産出： [GetBureaucratSwapPluralWithIcon]) = 0.05<br>
+・planet_bureaucrats_society_research_produces_add(£society_research£ ：100あたりの産出： [GetBureaucratSwapPluralWithIcon]) = 1<br>
+・planet_buildings_temples_cost_mult(聖堂コスト) = -0.15<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_disillusioned</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>幻滅</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>negative</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>本人(条件あり):<br>
+・条件：{"is_militarist": "yes", "owner?": {"NOT": {"has_ethic": "ethic_absolute_militarist"}, "is_fanatic_militarist": "yes"}}<br>
+・species_leader_exp_gain = -0.1<br>
+<br>
+・条件：{"is_militarist": "yes", "owner?": {"is_fanatic_militarist": "no", "has_ethic": "ethic_militarist"}}<br>
+・species_leader_exp_gain = -0.2<br>
+<br>
+・条件：{"is_militarist": "yes", "owner?": {"is_militarist": "no"}}<br>
+・species_leader_exp_gain = -0.3<br>
+・negative_traits_leader(リーダーのネガティブな特性の最大値) = 1<br>
+<br>
+・条件：{"is_pacifist": "yes", "owner?": {"NOT": {"has_ethic": "ethic_absolute_pacifist"}, "is_fanatic_pacifist": "yes"}}<br>
+・species_leader_exp_gain = -0.1<br>
+<br>
+・条件：{"is_pacifist": "yes", "owner?": {"is_fanatic_pacifist": "no", "has_ethic": "ethic_pacifist"}}<br>
+・species_leader_exp_gain = -0.2<br>
+<br>
+・条件：{"is_pacifist": "yes", "owner?": {"is_pacifist": "no"}}<br>
+・species_leader_exp_gain = -0.3<br>
+・negative_traits_leader(リーダーのネガティブな特性の最大値) = 1<br>
+<br>
+・条件：{"is_spiritualist": "yes", "owner?": {"NOT": {"has_ethic": "ethic_absolute_spiritualist"}, "is_fanatic_spiritualist": "yes"}}<br>
+・species_leader_exp_gain = -0.1<br>
+<br>
+・条件：{"is_spiritualist": "yes", "owner?": {"is_fanatic_spiritualist": "no", "has_ethic": "ethic_spiritualist"}}<br>
+・species_leader_exp_gain = -0.2<br>
+<br>
+・条件：{"is_spiritualist": "yes", "owner?": {"is_spiritualist": "no"}}<br>
+・species_leader_exp_gain = -0.3<br>
+・negative_traits_leader(リーダーのネガティブな特性の最大値) = 1<br>
+<br>
+・条件：{"is_materialist": "yes", "owner?": {"NOT": {"has_ethic": "ethic_absolute_materialist"}, "is_fanatic_materialist": "yes"}}<br>
+・species_leader_exp_gain = -0.1<br>
+<br>
+・条件：{"is_materialist": "yes", "owner?": {"is_fanatic_materialist": "no", "has_ethic": "ethic_materialist"}}<br>
+・species_leader_exp_gain = -0.2<br>
+<br>
+・条件：{"is_materialist": "yes", "owner?": {"is_materialist": "no"}}<br>
+・species_leader_exp_gain = -0.3<br>
+・negative_traits_leader(リーダーのネガティブな特性の最大値) = 1<br>
+<br>
+・条件：{"is_xenophobe": "yes", "owner?": {"NOT": {"has_ethic": "ethic_absolute_xenophobe"}, "is_fanatic_xenophobe": "yes"}}<br>
+・species_leader_exp_gain = -0.1<br>
+<br>
+・条件：{"is_xenophobe": "yes", "owner?": {"is_fanatic_xenophobe": "no", "has_ethic": "ethic_xenophobe"}}<br>
+・species_leader_exp_gain = -0.2<br>
+<br>
+・条件：{"is_xenophobe": "yes", "owner?": {"is_xenophobe": "no"}}<br>
+・species_leader_exp_gain = -0.3<br>
+・negative_traits_leader(リーダーのネガティブな特性の最大値) = 1<br>
+<br>
+・条件：{"is_xenophile": "yes", "owner?": {"NOT": {"has_ethic": "ethic_absolute_xenophile"}, "is_fanatic_xenophile": "yes"}}<br>
+・species_leader_exp_gain = -0.1<br>
+<br>
+・条件：{"is_xenophile": "yes", "owner?": {"is_fanatic_xenophile": "no", "has_ethic": "ethic_xenophile"}}<br>
+・species_leader_exp_gain = -0.2<br>
+<br>
+・条件：{"is_xenophile": "yes", "owner?": {"is_xenophile": "no"}}<br>
+・species_leader_exp_gain = -0.3<br>
+・negative_traits_leader(リーダーのネガティブな特性の最大値) = 1<br>
+<br>
+・条件：{"is_authoritarian": "yes", "owner?": {"NOT": {"has_ethic": "ethic_absolute_authoritarian"}, "is_fanatic_authoritarian": "yes"}}<br>
+・species_leader_exp_gain = -0.1<br>
+<br>
+・条件：{"is_authoritarian": "yes", "owner?": {"is_fanatic_authoritarian": "no", "has_ethic": "ethic_authoritarian"}}<br>
+・species_leader_exp_gain = -0.2<br>
+<br>
+・条件：{"is_authoritarian": "yes", "owner?": {"is_authoritarian": "no"}}<br>
+・species_leader_exp_gain = -0.3<br>
+・negative_traits_leader(リーダーのネガティブな特性の最大値) = 1<br>
+<br>
+・条件：{"is_egalitarian": "yes", "owner?": {"NOT": {"has_ethic": "ethic_absolute_egalitarian"}, "is_fanatic_egalitarian": "yes"}}<br>
+・species_leader_exp_gain = -0.1<br>
+<br>
+・条件：{"is_egalitarian": "yes", "owner?": {"is_fanatic_egalitarian": "no", "has_ethic": "ethic_egalitarian"}}<br>
+・species_leader_exp_gain = -0.2<br>
+<br>
+・条件：{"is_egalitarian": "yes", "owner?": {"is_egalitarian": "no"}}<br>
+・species_leader_exp_gain = -0.3<br>
+・negative_traits_leader(リーダーのネガティブな特性の最大値) = 1<br>
+<br>
+custom_tooltip_with_modifiers:<br>
+このリーダーの志向からどれだけ逸脱するかによって、 その影響は異なる</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_cultural_envoy_indoctrinator</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>教導者</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>リーダーアサイン時:<br>
+・cultural_envoy_conversion_rate_add(月間のイデオロギーが転向したPOP数) = @cultural_envoy_indoctrinator_envoy_conversion_rate<br>
+<br>
+評議会:<br>
+・pop_government_ethic_attraction(統治志向の魅力) = @cultural_envoy_indoctrinator_council_ethic_attraction<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_cultural_envoy_zealot</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>狂信者</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>リーダーアサイン時:<br>
+・ship_speed_mult(亜光速移動速度) = @cultural_envoy_zealot_envoy_ship_speed<br>
+<br>
+本人:<br>
+・cultural_envoy_leader_exp_gain_mult(イデオロギーの転向による経験値) = @cultural_envoy_zealot_envoy_leader_xp<br>
+<br>
+評議会:<br>
+・council_agenda_progress_speed(評議会の方針の進行速度) = @cultural_envoy_zealot_council_agenda_speed<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_cultural_envoy_persuasive_luminary</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>説得の名手</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>リーダーアサイン時:<br>
+・cultural_envoy_opinion_loss_mult(イデオロギーの転向による態度の悪化) = @cultural_envoy_persuasive_luminary_envoy_opinion_loss<br>
+・ship_cultural_envoy_consumer_goods_upkeep_mult(£consumer_goods£ 維持費：[GetCulturalEnvoyNamePlural]) = @cultural_envoy_persuasive_luminary_envoy_conversion_upkeep<br>
+<br>
+評議会:<br>
+・diplo_weight_mult(外交発言力) = @cultural_envoy_persuasive_luminary_council_diplo_weight<br>
+<br></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>leader_trait_cultural_envoy_negotiator</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>交渉人</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>yes</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>basic</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>評議会:<br>
+・ship_cultural_envoy_ship_cost_mult([GetCulturalEnvoyName]の建造コスト) = @cultural_envoy_negotiator_council_build_cost<br>
+・ship_cultural_envoy_consumer_goods_upkeep_mult(£consumer_goods£ 維持費：[GetCulturalEnvoyNamePlural]) = @cultural_envoy_negotiator_council_conversion_upkeep<br>
+<br>
+帝国(条件あり):<br>
+・条件：{"exists": "fleet", "fleet": {"has_fleet_flag": "cultural_envoy_fleet_converting"}}<br>
+・country_trade_produces_mult(月間£trade£ 交易) = @cultural_envoy_negotiator_envoy_conversion_trade<br>
+<br>
+custom_tooltip:<br>
+£cultural_envoy_ship£ §Y[GetCulturalEnvoyName]§!の§E効果§!：\n    転向活動中の月間£trade£ 交易：§G+@cultural_envoy_negotiator_envoy_conversion_trade|0%§!\n\n§Y評議員§!がもたらす£empire£ §Y帝国§!§E効果§!：\n    [GetCulturalEnvoyName]の建造コスト：§G@cultural_envoy_negotiator_council_build_cost|0%§!\n    転向活動の維持費：§G@cultural_envoy_negotiator_council_conversion_upkeep|0%§!</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>no</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>subclass_commander_admiral</p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
@@ -44105,7 +46569,7 @@ custom_tooltip_with_modifiers:<br>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>{
   "NAND": {
-    "owner": {
+    "owner?": {
       "has_civic": "civic_distinguished_admiralty"
     },
     "is_heir": "yes"
@@ -44169,7 +46633,7 @@ custom_tooltip_with_modifiers:<br>
 <p>{
   "trait_is_crisis_faction_check": "no",
   "NAND": {
-    "owner": {
+    "owner?": {
       "has_civic": "civic_distinguished_admiralty"
     },
     "is_heir": "yes"
@@ -44203,10 +46667,10 @@ custom_tooltip_with_modifiers:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>惑星:<br>
-・job_soldier_stability_add(100[soldier.GetIcon][GetSoldier]の職業枠あたりの安定度) = 1<br>
+・job_soldier_stability_add(£mod_planet_stability_add£ ：100あたりの産出： [GetSoldierSwapPluralWithIcon]) = 1<br>
 <br>
 セクター:<br>
-・job_soldier_stability_add(100[soldier.GetIcon][GetSoldier]の職業枠あたりの安定度) = 0.5<br>
+・job_soldier_stability_add(£mod_planet_stability_add£ ：100あたりの産出： [GetSoldierSwapPluralWithIcon]) = 0.5<br>
 <br>
 custom_tooltip_with_modifiers:<br>
 §G総督の特性に特化した熟練クラス§!</p>
@@ -44326,8 +46790,15 @@ custom_tooltip_with_modifiers:<br>
 連邦:<br>
 ・cohesion_add = 0.5<br>
 <br>
-custom_tooltip_with_modifiers:<br>
-§G連邦と[GetGalCommunityOrGalImperium]の代表者となることに特化した熟練クラス§!</p>
+リーダーアサイン時(条件あり):<br>
+・条件：{"owner?": {"has_force_of_will_dlc": "yes"}}<br>
+・cultural_envoy_conversion_rate_add(月間のイデオロギーが転向したPOP数) = @delegate_trait_cultural_envoy_speed<br>
+<br>
+派閥(条件あり):<br>
+・条件：{"owner?": {"has_force_of_will_dlc": "yes"}, "has_same_ethic_as_ideology": "owner.ideology"}<br>
+・advocate_matching_ideological_strength_mult(一致する志向を持つ布教者によるイデオロギー強度) = @ideology_strength_advocate_delegate_mult<br>
+<br>
+custom_tooltip_with_modifiers:<br></p>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>no</p>
@@ -44374,11 +46845,11 @@ custom_tooltip_with_modifiers:<br>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
 <p>惑星:<br>
-・planet_jobs_specialist_produces_mult([GetSpecialist]POPの資源産出) = 0.05<br>
+・planet_jobs_specialist_produces_mult([pop_cat_specialist.GetIcon][pop_cat_specialist.GetNamePlural]POPの資源産出) = 0.05<br>
 ・pop_amenities_usage_mult(POPの快適度使用量) = -0.1<br>
 <br>
 セクター:<br>
-・planet_jobs_specialist_produces_mult([GetSpecialist]POPの資源産出) = 0.025<br>
+・planet_jobs_specialist_produces_mult([pop_cat_specialist.GetIcon][pop_cat_specialist.GetNamePlural]POPの資源産出) = 0.025<br>
 ・pop_amenities_usage_mult(POPの快適度使用量) = -0.05<br>
 <br>
 custom_tooltip_with_modifiers:<br>
