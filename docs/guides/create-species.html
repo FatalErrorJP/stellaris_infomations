@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="generator" content="Asciidoctor 2.0.23">
-<title>【Stellaris 4.2.4】ポートレート＆種族の作り方</title>
+<title>【Stellaris 4.6.0】ポートレート＆種族の作り方</title>
 <link rel="stylesheet" href="../css/default.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 <!-- Google tag (gtag.js) -->
@@ -20,7 +20,7 @@
 </head>
 <body class="article toc2 toc-left">
 <div id="header">
-<h1>【Stellaris 4.2.4】ポートレート＆種族の作り方</h1>
+<h1>【Stellaris 4.6.0】ポートレート＆種族の作り方</h1>
 <div id="toc" class="toc2">
 <div id="toctitle">目次</div>
 <ul class="sectlevel1">
@@ -480,8 +480,7 @@ D言語くん種族(機械知性)、D言語くん種族(岩石種族)が作成�
 </div>
 <div class="paragraph">
 <p>以下はD言語くんの定義を作成した時のサンプルです。<br>
-保存する際の文字コードはUTF-8 BOMありを指定してください。<br>
-BOMありです。何故かこのファイルは他と違ってBOMありにしないといけないので注意してください。<br></p>
+保存する際の文字コードはUTF-8 BOMなしを指定してください。</p>
 </div>
 <details open>
 <summary class="title">common\name_lists\d-man_name_lists.txt</summary>
@@ -1552,71 +1551,45 @@ d-man-machines = {
 					text = SPECIES_CLASS_MUST_USE_MACHINE_INTELLIGENCE
 				}
 			}
-			ethics = { # Prunes every potential etchic except gestalt consciousness
+			ethics = { # Prunes every potential ethic except gestalt consciousness
 				NOR = {
+					value = ethic_absolute_authoritarian
 					value = ethic_fanatic_authoritarian
 					value = ethic_authoritarian
+					value = ethic_absolute_egalitarian
 					value = ethic_fanatic_egalitarian
 					value = ethic_egalitarian
+					value = ethic_absolute_xenophobe
 					value = ethic_fanatic_xenophobe
 					value = ethic_xenophobe
+					value = ethic_absolute_xenophile
 					value = ethic_fanatic_xenophile
 					value = ethic_xenophile
+					value = ethic_absolute_militarist
 					value = ethic_fanatic_militarist
 					value = ethic_militarist
+					value = ethic_absolute_pacifist
 					value = ethic_fanatic_pacifist
 					value = ethic_pacifist
+					value = ethic_absolute_spiritualist
 					value = ethic_fanatic_spiritualist
 					value = ethic_spiritualist
+					value = ethic_absolute_materialist
 					value = ethic_fanatic_materialist
 					value = ethic_materialist
 					text = SPECIES_CLASS_MUST_USE_GESTALT_CONSCIOUSNESS
 				}
 			}
 		}
-		AND = {
-			limit = {
-				has_synthetic_dawn = no
-				has_machine_age_dlc = no
-				has_shroud_dlc = yes
-			}
-			origin = {
-				value = origin_shroud_forged
-			}
-		}
 	}
 	possible_secondary = {
-		always = no
+		origin = {
+			value = origin_forever_cruise
+		}
+		civics = {
+			NOT = { value = civic_machine_servitor }
+		}
 		text = SECONDARY_SPECIES_CLASS_INVALID
-	}
-
-	# プレイ可能な条件
-	# バニラの機械種族の条件に準拠
-	# 機械知性はDLC(Synthetic Dawn)または(Machine Age)が必須
-	playable = {
-		OR = {
-			has_synthetic_dawn = yes
-			has_machine_age_dlc = yes
-			AND = {
-				is_scope_valid = yes
-				has_origin = origin_shroud_forged
-			}
-		}
-	}
-	randomized = {
-		OR = {
-			has_synthetic_dawn = yes
-			has_machine_age_dlc = yes
-			AND = {
-				is_scope_valid = yes
-				has_origin = origin_shroud_forged
-			}
-		}
-		# The create_species effect can't properly take the possible trigger below into account.
-		# Work around this by disabling this class for species randomization after game start.
-		NOT = {
-			has_global_flag = game_started
-		}
 	}
 
 	# デフォルト種族特性「機械」
