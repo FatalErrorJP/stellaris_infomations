@@ -7,7 +7,7 @@ from src.vo.trait import Trait
 class TraitParser(BaseParser):
     _model_class: Type[Trait] = Trait
 
-    def _get_simlle_list_keys(self) -> list[str]:
+    def _get_simple_list_keys(self) -> list[str]:
         return ['opposites', 'leader_class', 'replace_traits', 'allowed_origins', 'forbidden_origins', 'allowed_ethics', 'forbidden_ethics',
                 'allowed_archetypes', 'localized_tags', 'tags']
 

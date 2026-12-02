@@ -6,7 +6,6 @@
 :imagesdir: images
 :icons: font
 :docinfo: private,shared
-:docinfodir: ../../staticfile/meta
 
 このガイドは静的画像を利用したポートレート＆種族の作り方を説明したものとなります。 +
 アニメーションをするような種族追加の方法はこのガイドの対象外となりますので、 +

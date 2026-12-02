@@ -4,7 +4,6 @@
 :sectnums:
 :docinfo: private,shared
 :icons: font
-:docinfodir: ../staticfile/meta
 
 == このサイトについて
 このサイトは、Stellarisの自作の解析結果を配置するためだけのサイトです。 +

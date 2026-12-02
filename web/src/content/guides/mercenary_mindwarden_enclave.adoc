@@ -7,7 +7,6 @@
 :imagesdir: images
 :icons: font
 :docinfo: private,shared
-:docinfodir: ../../staticfile/meta
 :stem: asciimath
 
 

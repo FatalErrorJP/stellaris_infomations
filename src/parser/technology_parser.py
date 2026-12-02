@@ -7,7 +7,7 @@ from src.vo.technology import Technology
 class TechnologyParser(BaseParser):
     _model_class: Type[Technology] = Technology
 
-    def _get_simlle_list_keys(self) -> list[str]:
+    def _get_simple_list_keys(self) -> list[str]:
         return ['category', 'feature_flags', 'weight_groups']
 
     def _get_prerequisites_block_keys(self) -> list[str]:

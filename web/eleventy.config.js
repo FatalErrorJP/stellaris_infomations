@@ -2,7 +2,7 @@ export default function (eleventyConfig) {
   // 静的ファイルをそのまま出力先へコピー
   eleventyConfig.addPassthroughCopy({ "public": "." });
 
-  // 中間生成HTMLは単独のページとしてdistに出力しない
+  // 中間生成HTMLは単独のページとしてdocsに出力しない
   eleventyConfig.ignores.add("src/generated/**");
 
   return {

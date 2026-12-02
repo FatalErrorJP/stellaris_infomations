@@ -8,7 +8,7 @@ from src.vo.base_vo import BaseVo
 
 class Technology(BaseVo):
     """
-    Stellarisの建造物データを保持するイミュータブルなクラス。
+    Stellarisのテクノロジーデータを保持するイミュータブルなクラス。
     ファイルから解析された情報をコンストラクタで設定し、その後は変更できません。
     """
 

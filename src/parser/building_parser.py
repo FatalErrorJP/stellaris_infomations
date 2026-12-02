@@ -11,7 +11,7 @@ from src.vo.building import Building
 class BuildingParser(BaseParser):
     _model_class: Type[Building] = Building
 
-    def _get_simlle_list_keys(self) -> list[str]:
+    def _get_simple_list_keys(self) -> list[str]:
         return ['building_sets', 'convert_to', 'upgrades', 'prerequisites']
 
     def _get_prerequisites_block_keys(self) -> list[str]:

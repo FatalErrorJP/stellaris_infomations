@@ -25,7 +25,7 @@ class BaseParser(ABC, Generic[T]):
             raise NotImplementedError(f"Class {self.__class__.__name__} must define _model_class.")
 
     @abstractmethod
-    def _get_simlle_list_keys(self) -> list[str]:
+    def _get_simple_list_keys(self) -> list[str]:
         # Simple string lists inside a block (e.g., building_sets = { item1 item2 })
         pass
 
@@ -75,7 +75,7 @@ class BaseParser(ABC, Generic[T]):
                 # 1つ分のデータをValue Objectに格納する
                 parsed_data = self._convert_types(file_path, obj_id, data)
                 datas.append(parsed_data)
-                obj_id = None  # 次のビルディングのためにリセット
+                obj_id = None
 
             else:
                 # 定義外のトップレベルのキーバリューペアなどは無視
@@ -154,7 +154,7 @@ class BaseParser(ABC, Generic[T]):
             block_start_match = self.key_block_start_pattern.match(line)
             if block_start_match:
                 key = block_start_match.group(1)
-                if key in self._get_simlle_list_keys():
+                if key in self._get_simple_list_keys():
                     # シンプルな文字列リストのブロックを処理 (例: building_sets = { government })
                     list_items, next_idx = self._extract_simple_list_content(lines, i + 1)
                     data_dict[key] = list_items

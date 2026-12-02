@@ -6,7 +6,7 @@ from src.vo.base_vo import BaseVo
 
 class Trait(BaseVo):
     """
-    Stellarisの建造物データを保持するイミュータブルなクラス。
+    Stellarisの特性データを保持するイミュータブルなクラス。
     ファイルから解析された情報をコンストラクタで設定し、その後は変更できません。
     """
 

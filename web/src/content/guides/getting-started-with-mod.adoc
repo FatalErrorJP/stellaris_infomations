@@ -5,7 +5,6 @@
 :imagesdir: images
 :icons: font
 :docinfo: private,shared
-:docinfodir: ../../staticfile/meta
 
 このガイドは、初めてStellarisのMod導入をしようと思っている人向けのガイドとなります。 +
 なお、本ガイドはWindows OS上で動作するSteam版のStellarisで動作することを前提としています。 +
