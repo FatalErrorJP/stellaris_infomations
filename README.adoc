@@ -5,19 +5,87 @@
 :sectnums:
 
 == これはなに？
-Stellarisの自作の解析用のコードと、解析結果を配置するためのリポジトリです。 +
-ドキュメントについては以下を参照してください。 +
-現状はリーダー特性一覧の解析結果のみを掲載しています。 +
+Stellarisの自作の解析用コードと、ガイド・解析結果・ツールなどのWebページをビルド・配置するためのリポジトリです。 +
+公開サイト(GitHub Pages)については以下を参照してください。 +
 https://fatalerrorjp.github.io/stellaris_infomations/
 
-== 使い方
-=== 前準備
-. Python3をインストールする
-  3.10以上推奨です。
-. AsciiDoctorをインストールする
-. src/settings/settings.pyを編集する +
-  Stellarisのインストールフォルダがデフォルトと異なる場合は``GAME_BASE_DIR``のパスを書き換えてください。
+Pythonによるゲームデータ解析、GraphvizによるSVG生成、AsciiDoc(`.adoc`)のHTML変換、Eleventy(11ty)によるサイトビルドを組み合わせ、最終的な公開ファイルを `docs/` 配下に出力しています。
 
-=== ツールの実行方法
-. ``main.bat``をダブルクリックする
-  docs配下に解析結果が出力されます。
+== ディレクトリ構成
+[source]
+----
+stellaris_infomations/
+├── README.adoc
+├── LICENSE
+├── .gitignore
+├── analyze.bat                # Python解析 + Graphviz変換(Stellarisアプデ時に実行)
+├── build.bat                  # docs と web/src/generated をクリーンして全体ビルド
+├── main.bat                   # analyze.bat -> build.bat をまとめて実行
+├── dev.bat                    # Eleventyの開発サーバーを起動
+├── docs/                      # Eleventyの出力先(GitHub Pages公開用・.html / 相対パス維持)
+│   ├── _config.yml
+│   ├── index.html
+│   ├── leader_traits.html
+│   ├── tech_tree.html
+│   ├── tech_tree.svg
+│   ├── graph.html
+│   ├── css/
+│   ├── js/
+│   └── guides/
+├── src/                       # Stellarisデータ解析用のPythonコード
+│   ├── main/                  # エントリーポイント・出力処理
+│   ├── parser/                # 各種定義ファイルのパーサー
+│   ├── readfile/              # ローカライズ・変数・バージョン読み込み
+│   ├── settings/              # パス設定(settings.py)・出力テンプレート(templates.py)
+│   └── vo/                    # 解析データ保持用クラス
+├── tmp/                       # tech_tree.dot 等の一時ファイル(.gitignore対象)
+└── web/                       # Eleventy + AsciiDoc ビルド環境
+    ├── eleventy.config.js     # Eleventy設定(output: "../docs"、静的コピー、中間HTML除外)
+    ├── package.json
+    ├── package-lock.json
+    ├── node_modules/          # .gitignore対象
+    ├── meta/                  # Asciidoctor docinfo(GA・メタタグ・フッター等)
+    ├── public/                # そのまま docs/ へコピーする静的ファイル
+    │   ├── _config.yml
+    │   ├── graph.html
+    │   ├── tech_tree.html
+    │   ├── tech_tree.svg      # analyze.bat で生成
+    │   ├── css/
+    │   ├── js/                # tech_tree_elements.js は analyze.bat で生成
+    │   └── guides/images/
+    ├── scripts/
+    │   └── build-adoc.mjs     # .adoc -> 中間HTML変換スクリプト
+    └── src/
+        ├── adoc-page.njk      # 生成済みHTMLをページ化するテンプレート
+        ├── _data/
+        │   └── pages.js       # src/generated/ 配下のHTML一覧を生成
+        ├── content/           # 元のAsciiDocファイル(leader_traits.adoc は analyze.bat で生成)
+        │   ├── index.adoc
+        │   ├── leader_traits.adoc
+        │   └── guides/*.adoc
+        └── generated/         # build-adoc.mjs が出力する中間HTML(.gitignore対象)
+----
+
+== 使い方
+
+=== 前準備
+. Python 3.10以上をインストールする(標準ライブラリのみで動作します)
+. Node.jsをインストールする(Eleventy v3系が動作する環境)
+. Ruby / Asciidoctorをインストールする(`asciidoctor` コマンドが通るようにする)
+. Graphvizをインストールする(`dot` コマンドが通るようにする)
+. `src/settings/settings.py` の `GAME_BASE_DIR` を、自身のStellarisインストールフォルダに合わせて編集する
+. `web/` ディレクトリで依存パッケージをインストールする
++
+[source]
+----
+cd web
+npm install
+----
+
+=== 実行方法
+各 `.bat` ファイルはダブルクリックで実行できます。PyCharm等の実行構成から呼び出す場合は、引数に `--nopause` を付けると完了時の `pause` をスキップできます。
+
+* `main.bat` : データ解析(`analyze.bat`)とサイトビルド(`build.bat`)をまとめて実行する
+* `analyze.bat` : Stellaris本体のデータ解析と `tech_tree.svg` の生成のみを実行する
+* `build.bat` : `docs/` と `web/src/generated/` をクリーンし、AsciiDoc変換とEleventyビルドを実行する
+* `dev.bat` : ローカルで表示確認するためのEleventy開発サーバーを起動する

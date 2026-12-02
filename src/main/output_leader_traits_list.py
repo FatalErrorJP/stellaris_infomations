@@ -2,19 +2,15 @@
 # -*- coding: utf-8 -*-
 import glob
 import os
-import pprint
 from typing import TextIO
 
 from src.parser.trait_parser import TraitParser
 from src.readfile.version import Version
-from src.settings import settings
+from src.settings import settings, templates
 from src.vo.trait import Trait
 
 
 def main() -> None:
-    if not os.path.exists(settings.OUTPUT_DIR):
-        os.mkdir(settings.OUTPUT_DIR)
-
     leader_traits = _read_file()
     _write_file(leader_traits)
 
@@ -42,25 +38,19 @@ def _read_file() -> list[Trait]:
 
 
 def _write_file(leader_traits: list[Trait]) -> None:
-    output_file = os.path.join(settings.OUTPUT_DIR, settings.OUTPUT_LEADER_TRAIT_FILE)
+    output_file = settings.OUTPUT_LEADER_TRAIT_FILE
+    output_file.parent.mkdir(parents=True, exist_ok=True)
 
     with open(output_file, 'w', encoding='utf-8') as wf:
-        # タイトル行
-        wf.writelines(settings.TEMPLATE_TITLE.format(title="リーダー特性一覧", version=Version.get_version()))
-        # テーブルヘッダー
-        wf.writelines(settings.TEMPLATE_LEADER_TRAITS_HEADER)
-        # テーブルデータ
+        wf.writelines(templates.TEMPLATE_TITLE.format(title="リーダー特性一覧", version=Version.get_version()))
+        wf.writelines(templates.TEMPLATE_LEADER_TRAITS_HEADER)
         _write_data(wf, leader_traits)
-        # テーブルフッター
-        wf.writelines(settings.TEMPLATE_FOOTER)
+        wf.writelines(templates.TEMPLATE_FOOTER)
 
 
 def _write_data(wf: TextIO, leader_traits: list[Trait]) -> None:
     for leader_trait in leader_traits:
-        #print("----" + leader_trait.obj_id)
-        #pprint.pprint(vars(leader_trait), indent=4, width=1)
-
-        wf.writelines(settings.TEMPLATE_LEADER_TRAITS_DATA.format(
+        wf.writelines(templates.TEMPLATE_LEADER_TRAITS_DATA.format(
             key=leader_trait.obj_id,
             name=leader_trait.name,
             commander=leader_trait.is_commander,

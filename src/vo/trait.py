@@ -161,7 +161,7 @@ class Trait(BaseVo):
 
     @property
     def ftl_inhibitor(self) -> str:
-        return self._get_bool_str(self._get_bool_str(self._ftl_inhibitor, 'no'))
+        return self._get_bool_str(self._ftl_inhibitor, 'no')
 
     @property
     def notify_on_gained(self) -> str:

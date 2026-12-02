@@ -1,4 +1,20 @@
-.idea/
+# Python
 __pycache__/
+*.py[cod]
+.venv/
 venv/
+
+# PyCharm / IDE
+.idea/
+
+# 一時ファイル・ビルド中間生成物
 tmp/
+web/node_modules/
+web/src/generated/
+
+# 作業用・OS生成ファイル
+tree.txt
+.DS_Store
+Thumbs.db
+
+# ※ docs/ は GitHub Pages 公開用のため除外しない

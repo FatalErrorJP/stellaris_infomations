@@ -1,0 +1,17 @@
+{
+  "name": "web",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "adoc": "node scripts/build-adoc.mjs",
+    "adoc:watch": "node scripts/build-adoc.mjs --watch",
+    "clean": "node -e \"import('node:fs').then(fs => { fs.rmSync('dist', { recursive: true, force: true }); fs.rmSync('src/generated', { recursive: true, force: true }); })\"",
+    "dev": "eleventy --serve",
+    "build": "npm run adoc && eleventy",
+    "build:clean": "npm run clean && npm run build"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "chokidar": "^4.0.0"
+  }
+}
