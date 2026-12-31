@@ -1,6 +1,6 @@
 
 function getVersion() {
-    return "v4.6.1";
+    return "v4.6.2";
 }
 
 function getElements() {

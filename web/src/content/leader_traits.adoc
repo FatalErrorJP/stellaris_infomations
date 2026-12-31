@@ -1,4 +1,4 @@
-= リーダー特性一覧 Verv4.6.1
+= リーダー特性一覧 Verv4.6.2
 最終更新日: {docdatetime}
 :docinfo: private,shared
 :table-caption: 表
@@ -16782,14 +16782,14 @@ custom_tooltip_with_modifiers: +
 ＆ yes
 ＆ basic
 ＆ 惑星: +
-・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.25 +
-・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.25 +
-・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 0.25 +
+・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.1 +
+・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.1 +
+・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 0.1 +
  +
 セクター: +
-・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.125 +
-・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.125 +
-・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 0.125 +
+・planet_jobs_physics_research_produces_mult(£job£ 職業からの£physics_research£ 物理学研究) = 0.05 +
+・planet_jobs_society_research_produces_mult(£job£ 職業からの£society_research£ 社会学研究) = 0.05 +
+・planet_jobs_engineering_research_produces_mult(£job£ 職業からの£engineering_research£ 工学研究) = 0.05 +
  +
 
 ＆ no
@@ -20349,7 +20349,7 @@ custom_tooltip: +
 ＆ yes
 ＆ veteran
 ＆ 評議会: +
-・command_limit_add(艦隊指揮上限) = 10 +
+・command_limit_add(艦隊指揮上限) = 50 +
 ・country_naval_cap_mult(宇宙軍許容量) = 0.05 +
 ・ship_starting_experience_add(艦船の初期経験値) = 75 +
  +
@@ -20367,7 +20367,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 軍国主義 +
 狂信的な軍国主義 +
-絶対的軍国主義者 +
+絶対的な軍国主義 +
 
 ＆ 
 ＆ 
@@ -20381,7 +20381,7 @@ custom_tooltip_with_modifiers: +
 ＆ yes
 ＆ veteran
 ＆ 評議会: +
-・command_limit_add(艦隊指揮上限) = 15 +
+・command_limit_add(艦隊指揮上限) = 75 +
 ・country_naval_cap_mult(宇宙軍許容量) = 0.1 +
 ・ship_starting_experience_add(艦船の初期経験値) = 150 +
  +
@@ -20410,7 +20410,7 @@ custom_tooltip_with_modifiers: +
 ＆ yes
 ＆ veteran
 ＆ 評議会: +
-・command_limit_add(艦隊指揮上限) = 20 +
+・command_limit_add(艦隊指揮上限) = 100 +
 ・country_naval_cap_mult(宇宙軍許容量) = 0.15 +
 ・ship_starting_experience_add(艦船の初期経験値) = 300 +
  +
@@ -20457,7 +20457,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 軍国主義 +
 狂信的な軍国主義 +
-絶対的軍国主義者 +
+絶対的な軍国主義 +
 
 ＆ 
 ＆ 
@@ -20549,7 +20549,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 精神主義 +
 狂信的な精神主義 +
-絶対的精神主義者 +
+絶対的な精神主義 +
 
 ＆ 
 ＆ 
@@ -20643,7 +20643,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 精神主義 +
 狂信的な精神主義 +
-絶対的精神主義者 +
+絶対的な精神主義 +
 
 ＆ 
 ＆ 
@@ -20732,7 +20732,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 権威主義 +
 狂信的な権威主義 +
-絶対的権威主義者 +
+絶対的な権威主義 +
 
 ＆ 
 ＆ 
@@ -20820,7 +20820,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 権威主義 +
 狂信的な権威主義 +
-絶対的権威主義者 +
+絶対的な権威主義 +
 
 ＆ 
 ＆ 
@@ -20916,7 +20916,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 受容主義 +
 狂信的な受容主義 +
-絶対的受容主義者 +
+絶対的な受容主義 +
 
 ＆ 
 ＆ 
@@ -21017,7 +21017,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 受容主義 +
 狂信的な受容主義 +
-絶対的受容主義者 +
+絶対的な受容主義 +
 
 ＆ 
 ＆ 
@@ -21104,7 +21104,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 平和主義 +
 狂信的な平和主義 +
-絶対的平和主義者 +
+絶対的な平和主義 +
 
 ＆ 
 ＆ 
@@ -21192,7 +21192,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 平和主義 +
 狂信的な平和主義 +
-絶対的平和主義者 +
+絶対的な平和主義 +
 
 ＆ 
 ＆ 
@@ -21282,7 +21282,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 物質主義 +
 狂信的な物質主義 +
-絶対的物質主義者 +
+絶対的な物質主義 +
 
 ＆ 
 ＆ 
@@ -21371,7 +21371,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 物質主義 +
 狂信的な物質主義 +
-絶対的物質主義者 +
+絶対的な物質主義 +
 
 ＆ 
 ＆ 
@@ -21458,7 +21458,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 排他主義 +
 狂信的な排他主義 +
-絶対的排他主義者 +
+絶対的な排他主義 +
 
 ＆ 
 ＆ 
@@ -21546,7 +21546,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 排他主義 +
 狂信的な排他主義 +
-絶対的排他主義者 +
+絶対的な排他主義 +
 
 ＆ 
 ＆ 
@@ -21632,7 +21632,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 排他主義 +
 狂信的な排他主義 +
-絶対的排他主義者 +
+絶対的な排他主義 +
 
 ＆ 
 ＆ 
@@ -21667,7 +21667,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 軍国主義 +
 狂信的な軍国主義 +
-絶対的軍国主義者 +
+絶対的な軍国主義 +
 
 ＆ 
 ＆ 
@@ -21703,7 +21703,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 精神主義 +
 狂信的な精神主義 +
-絶対的精神主義者 +
+絶対的な精神主義 +
 
 ＆ 
 ＆ 
@@ -21739,7 +21739,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 権威主義 +
 狂信的な権威主義 +
-絶対的権威主義者 +
+絶対的な権威主義 +
 
 ＆ 
 ＆ 
@@ -21775,7 +21775,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 受容主義 +
 狂信的な受容主義 +
-絶対的受容主義者 +
+絶対的な受容主義 +
 
 ＆ 
 ＆ 
@@ -21811,7 +21811,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 平和主義 +
 狂信的な平和主義 +
-絶対的平和主義者 +
+絶対的な平和主義 +
 
 ＆ 
 ＆ 
@@ -21847,7 +21847,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 物質主義 +
 狂信的な物質主義 +
-絶対的物質主義者 +
+絶対的な物質主義 +
 
 ＆ 
 ＆ 
@@ -25462,7 +25462,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 
 ＆ 狂信的な平和主義 +
-絶対的平和主義者 +
+絶対的な平和主義 +
 
 ＆ 
 ＆ {
@@ -25517,7 +25517,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 
 ＆ 狂信的な軍国主義 +
-絶対的軍国主義者 +
+絶対的な軍国主義 +
 
 ＆ 
 ＆ {
@@ -25572,7 +25572,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 
 ＆ 狂信的な精神主義 +
-絶対的精神主義者 +
+絶対的な精神主義 +
 
 ＆ 
 ＆ {
@@ -25627,7 +25627,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 
 ＆ 狂信的な物質主義 +
-絶対的物質主義者 +
+絶対的な物質主義 +
 
 ＆ 
 ＆ {
@@ -25682,7 +25682,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 
 ＆ 狂信的な平等主義 +
-絶対的平等主義者 +
+絶対的な平等主義 +
 
 ＆ 
 ＆ {
@@ -25737,7 +25737,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 
 ＆ 狂信的な権威主義 +
-絶対的権威主義者 +
+絶対的な権威主義 +
 
 ＆ 
 ＆ {
@@ -25792,7 +25792,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 
 ＆ 狂信的な受容主義 +
-絶対的受容主義者 +
+絶対的な受容主義 +
 
 ＆ 
 ＆ {
@@ -25847,7 +25847,7 @@ custom_tooltip_with_modifiers: +
 ＆ 
 ＆ 
 ＆ 狂信的な排他主義 +
-絶対的排他主義者 +
+絶対的な排他主義 +
 
 ＆ 
 ＆ {
